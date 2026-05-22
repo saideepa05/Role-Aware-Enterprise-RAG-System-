@@ -1,0 +1,107 @@
+[
+  {
+    "id": "hr_01",
+    "role": "hr",
+    "question": "How many days of Paid Time Off are employees entitled to per year?",
+    "ground_truth": "Employees are entitled to 20 days of Paid Time Off (PTO) per year.",
+    "expected_source": "hr_policy"
+  },
+  {
+    "id": "hr_02",
+    "role": "hr",
+    "question": "What is the monthly remote work stipend and what can it be used for?",
+    "ground_truth": "A stipend of $100 per month is provided for home internet and office supplies.",
+    "expected_source": "hr_policy"
+  },
+  {
+    "id": "hr_03",
+    "role": "hr",
+    "question": "When do performance reviews occur and what are the criteria for promotions?",
+    "ground_truth": "Performance reviews occur bi-annually in June and December. Promotions are strictly merit-based and require manager sponsorship.",
+    "expected_source": "hr_policy"
+  },
+  {
+    "id": "hr_04",
+    "role": "hr",
+    "question": "What is the maternity and paternity leave policy for primary and secondary caregivers?",
+    "ground_truth": "Maternity and paternity leave is fully paid for up to 16 weeks for primary caregivers and 8 weeks for secondary caregivers.",
+    "expected_source": "hr_policy"
+  },
+  {
+    "id": "finance_01",
+    "role": "finance",
+    "question": "Which department had the highest total Q3 expenses and how much were they?",
+    "ground_truth": "Engineering had the highest expenses at $2,700,000 total (server infrastructure scaling, datacenter maintenance, R&D on AI features, and cloud storage expansion).",
+    "expected_source": "financial_report"
+  },
+  {
+    "id": "finance_02",
+    "role": "finance",
+    "question": "What was the Q3 profit for the sales department in the NA region?",
+    "ground_truth": "The sales department had a Q3 profit of $4,200,000 in the NA region from strong enterprise sales growth.",
+    "expected_source": "financial_report"
+  },
+  {
+    "id": "finance_03",
+    "role": "finance",
+    "question": "What is the annual reimbursement amount for wellness and learning expenses?",
+    "ground_truth": "Up to $500 per year is available for wellness and learning reimbursement, open to all employees.",
+    "expected_source": "hr_policy"
+  },
+  {
+    "id": "finance_04",
+    "role": "finance",
+    "question": "Which regions did the sales department operate in during Q3 and what were the profits per region?",
+    "ground_truth": "Sales operated in NA ($4.2M profit), APAC ($1.7M), EU ($3.0M), and LATAM ($1.05M).",
+    "expected_source": "financial_report"
+  },
+  {
+    "id": "engineering_01",
+    "role": "engineering",
+    "question": "What database issue was detected on 2026-05-14 and how was it resolved?",
+    "ground_truth": "High CPU utilization was detected on replica-db-2. An auto-scaling event was triggered and replica-db-3 was added to the cluster.",
+    "expected_source": "server_log"
+  },
+  {
+    "id": "engineering_02",
+    "role": "engineering",
+    "question": "Were there any errors related to the payment gateway service? What caused them?",
+    "ground_truth": "Yes — connection timeout to the external Stripe API. It was retried and the connection was restored successfully.",
+    "expected_source": "server_log"
+  },
+  {
+    "id": "engineering_03",
+    "role": "engineering",
+    "question": "Were there any frontend application errors in the logs?",
+    "ground_truth": "Yes, an unhandled exception occurred: a React component crashed in UserProfile.",
+    "expected_source": "server_log"
+  },
+  {
+    "id": "exec_01",
+    "role": "exec",
+    "question": "Which services had errors or warnings on 2026-05-14?",
+    "ground_truth": "The payment-gateway (Stripe timeout), database (high CPU on replica-db-2, slow query), frontend (React crash), email-service (SMTP timeout), and auth-service (charlie failed login attempts) all had issues.",
+    "expected_source": "server_log"
+  },
+  {
+    "id": "exec_02",
+    "role": "exec",
+    "question": "What was the total Q3 revenue for the sales department across all regions?",
+    "ground_truth": "Total sales revenue was $11,700,000: NA $5M, APAC $2M, EU $3.5M, LATAM $1.2M.",
+    "expected_source": "financial_report"
+  },
+  {
+    "id": "sales_01",
+    "role": "sales",
+    "question": "What are the core working hours employees must be available during?",
+    "ground_truth": "Core hours are 10 AM to 3 PM EST. Working hours are otherwise flexible.",
+    "expected_source": "hr_policy"
+  },
+  {
+    "id": "sales_02",
+    "role": "sales",
+    "question": "What health insurance coverage does the company provide for employees and their dependents?",
+    "ground_truth": "Health insurance is fully covered for the employee, with 80% coverage for dependents.",
+    "expected_source": "hr_policy"
+  }
+]

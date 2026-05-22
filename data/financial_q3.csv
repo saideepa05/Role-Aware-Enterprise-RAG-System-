@@ -1,0 +1,20 @@
+department,revenue,expenses,profit,notes,region
+engineering,0,1500000,-1500000,Q3 Server infrastructure scaling costs,NA
+finance,0,200000,-200000,Software licenses and audit fees,Global
+sales,5000000,800000,4200000,Strong Q3 enterprise sales growth,NA
+marketing,0,600000,-600000,Ad spend for new product launch,Global
+sales,2000000,300000,1700000,APAC region expansion success,APAC
+sales,3500000,500000,3000000,EU compliance upgrades hit sales slightly,EU
+marketing,0,250000,-250000,Local influencer campaigns,APAC
+marketing,0,300000,-300000,Trade show sponsorships,EU
+engineering,0,500000,-500000,Datacenter maintenance,EU
+engineering,0,700000,-700000,R&D on new AI features,NA
+hr,0,150000,-150000,Recruiting agency fees,Global
+hr,0,50000,-50000,Annual employee wellness program,NA
+operations,0,400000,-400000,Logistics and shipping overhead,NA
+operations,0,200000,-200000,Office rent and utilities,EU
+sales,1200000,150000,1050000,Emerging markets growth,LATAM
+marketing,0,100000,-100000,Social media ads,LATAM
+engineering,0,300000,-300000,Cloud storage expansion,APAC
+finance,0,50000,-50000,Tax consulting fees,EU
+operations,0,120000,-120000,Supply chain disruptions cost,APAC

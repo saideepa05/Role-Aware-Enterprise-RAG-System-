@@ -1,0 +1,47 @@
+{
+  "alice": {
+    "name": "Alice HR",
+    "role": "hr",
+    "department": "Human Resources"
+  },
+  "bob": {
+    "name": "Bob Finance",
+    "role": "finance",
+    "department": "Finance"
+  },
+  "charlie": {
+    "name": "Charlie Eng",
+    "role": "engineering",
+    "department": "Engineering"
+  },
+  "diana": {
+    "name": "Diana Exec",
+    "role": "exec",
+    "department": "Executive"
+  },
+  "eve": {
+    "name": "Eve Sales",
+    "role": "sales",
+    "department": "Sales"
+  },
+  "frank": {
+    "name": "Frank Sales",
+    "role": "sales",
+    "department": "Sales"
+  },
+  "grace": {
+    "name": "Grace Finance",
+    "role": "finance",
+    "department": "Finance"
+  },
+  "heidi": {
+    "name": "Heidi HR",
+    "role": "hr",
+    "department": "Human Resources"
+  },
+  "ivan": {
+    "name": "Ivan Eng",
+    "role": "engineering",
+    "department": "Engineering"
+  }
+}

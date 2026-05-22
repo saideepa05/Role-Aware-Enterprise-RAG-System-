@@ -1,0 +1,110 @@
+[
+  {
+    "timestamp": "2026-05-14T08:00:00Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User bob successfully logged in"
+  },
+  {
+    "timestamp": "2026-05-14T08:05:12Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User alice successfully logged in"
+  },
+  {
+    "timestamp": "2026-05-14T08:15:00Z",
+    "level": "ERROR",
+    "service": "payment-gateway",
+    "message": "Connection timeout to external Stripe API"
+  },
+  {
+    "timestamp": "2026-05-14T08:20:00Z",
+    "level": "WARN",
+    "service": "payment-gateway",
+    "message": "Retrying Stripe API connection... Attempt 2"
+  },
+  {
+    "timestamp": "2026-05-14T08:22:15Z",
+    "level": "INFO",
+    "service": "payment-gateway",
+    "message": "Stripe API connection restored"
+  },
+  {
+    "timestamp": "2026-05-14T09:30:00Z",
+    "level": "WARN",
+    "service": "database",
+    "message": "High CPU utilization detected on replica-db-2"
+  },
+  {
+    "timestamp": "2026-05-14T09:35:00Z",
+    "level": "INFO",
+    "service": "database",
+    "message": "Auto-scaling event triggered. Adding replica-db-3"
+  },
+  {
+    "timestamp": "2026-05-14T09:40:00Z",
+    "level": "INFO",
+    "service": "database",
+    "message": "replica-db-3 successfully joined the cluster"
+  },
+  {
+    "timestamp": "2026-05-14T10:00:00Z",
+    "level": "ERROR",
+    "service": "frontend",
+    "message": "Unhandled exception: React component crashed in UserProfile"
+  },
+  {
+    "timestamp": "2026-05-14T10:05:00Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User charlie failed login attempt: Invalid password"
+  },
+  {
+    "timestamp": "2026-05-14T10:06:00Z",
+    "level": "WARN",
+    "service": "auth-service",
+    "message": "User charlie failed login attempt: Invalid password (2)"
+  },
+  {
+    "timestamp": "2026-05-14T10:08:00Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User charlie successfully logged in"
+  },
+  {
+    "timestamp": "2026-05-14T11:00:00Z",
+    "level": "INFO",
+    "service": "email-service",
+    "message": "Sent 500 weekly newsletter emails successfully"
+  },
+  {
+    "timestamp": "2026-05-14T11:15:00Z",
+    "level": "ERROR",
+    "service": "email-service",
+    "message": "Failed to send password reset email to hr@example.com (SMTP timeout)"
+  },
+  {
+    "timestamp": "2026-05-14T12:00:00Z",
+    "level": "INFO",
+    "service": "cache",
+    "message": "Redis cache cleared by admin user"
+  },
+  {
+    "timestamp": "2026-05-14T12:30:00Z",
+    "level": "INFO",
+    "service": "analytics",
+    "message": "Daily batch job completed in 45 seconds"
+  },
+  {
+    "timestamp": "2026-05-14T13:00:00Z",
+    "level": "WARN",
+    "service": "database",
+    "message": "Slow query detected (>5000ms): SELECT * FROM sales_data WHERE region='EU'"
+  },
+  {
+    "timestamp": "2026-05-14T14:00:00Z",
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User diana successfully logged in"
+  }
+]
