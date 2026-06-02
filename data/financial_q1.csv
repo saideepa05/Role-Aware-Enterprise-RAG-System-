@@ -1,0 +1,102 @@
+Department,Category,Revenue,Expenses,Profit,Region,Notes
+Sales,Enterprise deals,3080000,620000,2460000,NA,Pipeline conversion rate 31%; Q1 annual contracts renewed
+Sales,SMB deals,890000,280000,610000,APAC,Australia and Japan key markets
+Sales,Renewals,1650000,190000,1460000,EU,Renewal rate 94%; churn down from Q4
+Sales,New logos,420000,310000,110000,LATAM,Brazil pilot closed; Colombia prospect active
+Sales,Channel partners,540000,160000,380000,NA,Three new reseller agreements signed
+Sales,Professional services,310000,120000,190000,EU,Implementation fees from two enterprise onboardings
+Sales,Upsell / expansion,720000,95000,625000,NA,Seat expansions at four existing accounts
+Sales,Trial conversions,185000,60000,125000,APAC,Freemium-to-paid conversions up 18%
+Engineering,Infrastructure,0,870000,-870000,NA,Data centre lease + hardware refresh
+Engineering,R&D,0,520000,-520000,NA,AI prototype — early research phase
+Engineering,Cloud,0,230000,-230000,NA,AWS reserved instances; cost optimisation ongoing
+Engineering,Security,0,145000,-145000,NA,Penetration test + WAF licences
+Engineering,DevOps tooling,0,88000,-88000,NA,CI/CD pipeline upgrade; new monitoring stack
+Finance,Operations,0,390000,-390000,NA,ERP maintenance and payroll processing
+Finance,FP&A,0,120000,-120000,NA,Q1 board deck and investor reporting
+Finance,Audit & compliance,0,95000,-95000,NA,External auditor fees for annual accounts
+Finance,Treasury,0,42000,-42000,NA,FX hedging costs; bank fees
+HR,Recruitment,0,265000,-265000,NA,18 roles filled; agency fees and job boards
+HR,Benefits,0,680000,-680000,NA,"Health, dental, vision premiums"
+HR,L&D,0,74000,-74000,NA,Training platform licences and conference travel
+HR,Payroll ops,0,55000,-55000,NA,Payroll processing and compliance
+Marketing,Digital campaigns,890000,410000,480000,NA,SEO + PPC; CPC down 14%
+Marketing,Events,0,180000,-180000,NA,Sponsorship of two industry conferences
+Marketing,Content & brand,0,95000,-95000,NA,"Copywriting, design, and video production"
+Marketing,PR,0,62000,-62000,NA,Agency retainer; two press releases issued
+Legal,Outside counsel,0,210000,-210000,NA,Contract reviews and IP filings
+Legal,Compliance,0,88000,-88000,NA,GDPR DPA renewals; privacy impact assessments
+Legal,IP & patents,0,45000,-45000,NA,Three patent applications filed
+IT,SaaS licences,0,320000,-320000,NA,"Productivity suite, CRM, ITSM tools"
+IT,Hardware,0,145000,-145000,NA,Laptop refresh for 28 new hires
+IT,Networking,0,67000,-67000,NA,SD-WAN upgrade at HQ
+IT,Support,0,89000,-89000,NA,Helpdesk staff costs; ticket volume up 12%
+Operations,Facilities,0,430000,-430000,NA,"Office rent, utilities, cleaning"
+Operations,Travel & expenses,0,118000,-118000,NA,Sales team travel; exec offsites
+Operations,Office supplies,0,24000,-24000,NA,General consumables and printing
+Customer Success,CSM headcount,0,490000,-490000,NA,7 CSMs covering 140 accounts
+Customer Success,Onboarding,0,95000,-95000,NA,Implementation support for 18 new customers
+Customer Success,Support tooling,0,48000,-48000,NA,Zendesk and Loom licences
+Product,Product management,0,380000,-380000,NA,4 PMs; roadmap tooling (Productboard)
+Product,UX & design,0,215000,-215000,NA,2 designers; Figma enterprise
+Product,User research,0,62000,-62000,NA,Usertesting.com and participant incentives
+Research,Applied ML,0,290000,-290000,NA,GPU compute for model training
+Research,Data science,0,175000,-175000,NA,3 data scientists; tooling
+Executive,Leadership,0,510000,-510000,NA,C-suite salaries apportioned to Q1
+Executive,Board & governance,0,78000,-78000,NA,Board meeting costs; D&O insurance
+Executive,Strategic initiatives,0,145000,-145000,NA,M&A advisory retainer
+Sales,Government sector,620000,190000,430000,NA,Two federal pilot contracts signed
+Sales,Healthcare vertical,480000,145000,335000,NA,HIPAA-compliant tier launched
+Sales,Education vertical,210000,85000,125000,NA,University consortium deal
+Engineering,Data engineering,0,195000,-195000,NA,Data lake migration to Snowflake
+Engineering,QA & testing,0,112000,-112000,NA,Automated test suite expansion
+Finance,Tax,0,88000,-88000,NA,Corporate tax provision Q1
+Finance,Accounts receivable,0,34000,-34000,NA,AR collections process improvement
+HR,DEI programmes,0,45000,-45000,NA,Unconscious bias training rollout
+HR,Employee relations,0,38000,-38000,NA,ER advisory and conflict resolution
+Marketing,Analyst relations,0,72000,-72000,NA,Gartner and Forrester briefings
+Marketing,Partner marketing,0,95000,-95000,NA,Co-marketing with three tech partners
+Legal,Employment law,0,55000,-55000,NA,Advice on two redundancy cases
+IT,Cybersecurity,0,178000,-178000,NA,"EDR, SIEM, and SOC-as-a-service"
+IT,Data management,0,92000,-92000,NA,Data governance tooling
+Operations,Insurance,0,210000,-210000,NA,Commercial liability and cyber insurance
+Operations,Logistics,0,56000,-56000,NA,Hardware shipping and asset tracking
+Customer Success,Renewals ops,0,68000,-68000,NA,Renewal forecasting tooling
+Customer Success,Community,0,42000,-42000,NA,User community platform licence
+Product,Analytics,0,88000,-88000,NA,Amplitude and Mixpanel licences
+Research,Infrastructure research,0,135000,-135000,NA,Cloud architecture prototyping
+Executive,Investor relations,0,92000,-92000,NA,Shareholder communications
+Sales,Mid-market,1240000,345000,895000,EU,Expanded EU sales team performing well
+Sales,Strategic accounts,1850000,280000,1570000,NA,Top 10 accounts managed by strategic team
+Engineering,Platform engineering,0,310000,-310000,NA,Internal developer platform build-out
+Engineering,Mobile,0,185000,-185000,NA,iOS and Android app development
+Finance,Accounts payable,0,28000,-28000,NA,AP processing automation project
+HR,Workforce planning,0,55000,-55000,NA,Headcount modelling for H2
+Marketing,Product marketing,0,145000,-145000,NA,"Positioning, messaging, and launch prep"
+Legal,Data privacy,0,68000,-68000,NA,Privacy counsel and DPA management
+IT,Identity & access,0,95000,-95000,NA,SSO and PAM solution roll-out
+Operations,Sustainability,0,38000,-38000,NA,Carbon offset programme initiated
+Customer Success,Escalations,0,55000,-55000,NA,Senior CSM escalation handling
+Product,Mobile product,0,135000,-135000,NA,PM dedicated to mobile roadmap
+Research,NLP research,0,210000,-210000,NA,Large language model fine-tuning experiments
+Executive,Communications,0,65000,-65000,NA,Internal comms and all-hands events
+Sales,Fintech vertical,390000,120000,270000,NA,Two fintech SaaS deals closed
+Sales,Retail vertical,285000,95000,190000,NA,Retail analytics module launched
+Engineering,Reliability,0,145000,-145000,NA,SRE team formation and tooling
+Finance,Financial reporting,0,78000,-78000,NA,Board and statutory reporting
+HR,Compensation & benefits ops,0,62000,-62000,NA,Annual comp review administration
+Marketing,Social media,0,58000,-58000,NA,LinkedIn and Twitter management
+Legal,Vendor contracts,0,48000,-48000,NA,Master service agreement reviews
+IT,Collaboration tools,0,115000,-115000,NA,"Slack, Zoom, and Confluence licences"
+Operations,Fleet & assets,0,42000,-42000,NA,Company vehicle maintenance
+Customer Success,Training & enablement,0,72000,-72000,NA,Customer training portal development
+Product,Growth product,0,165000,-165000,NA,PM on activation and retention flows
+Research,Computer vision,0,185000,-185000,NA,Vision model for document processing
+Executive,Strategy consulting,0,245000,-245000,NA,McKinsey engagement — market expansion
+Sales,Nonprofit vertical,145000,65000,80000,NA,Discounted tier for nonprofits launched
+Engineering,API platform,0,225000,-225000,NA,Public API v2 development
+Finance,Risk management,0,58000,-58000,NA,Enterprise risk register maintained
+HR,HR systems,0,95000,-95000,NA,HRIS upgrade to Workday
+Marketing,Demand generation,0,285000,-285000,NA,"MQL target 2,400; achieved 2,180"
+IT,Backup & DR,0,88000,-88000,NA,Disaster recovery testing completed
+Customer Success,Health scoring,0,48000,-48000,NA,CS health score model built

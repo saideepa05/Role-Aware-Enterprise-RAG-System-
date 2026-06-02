@@ -15,6 +15,8 @@ from langchain_community.callbacks import get_openai_callback
 # pyrefly: ignore [missing-import]
 from graph import app as rag_app, SENTINEL_PENDING
 # pyrefly: ignore [missing-import]
+import approval_queue as aq
+# pyrefly: ignore [missing-import]
 from evaluator import evaluate_question, PASS_FAITHFULNESS, PASS_JUDGE_SCORE
 # pyrefly: ignore [missing-import]
 from monitor import (
@@ -339,16 +341,28 @@ with st.sidebar:
 
     st.markdown("---")
 
+    # ── Approval queue badge (exec only) ───────────────────────────────────────
+    if aq.can_approve(active_user["role"]):
+        pending_count = len(aq.get_pending())
+        if pending_count:
+            st.warning(f"📋 {pending_count} approval(s) waiting — see **Approvals** tab")
+        else:
+            st.success("📋 No pending approvals")
+
+    st.markdown("---")
+
     # ── Architecture overview ──────────────────────────────────────────────────
     st.subheader("🤖 Multi-Agent Nodes")
     st.markdown("""
-| Agent | Data |
-|-------|------|
-| 👥 HR | HR Policies |
-| 💰 Finance | Financials + HR |
-| ⚙️ Engineering | Logs + HR |
-| 🎯 Exec | All Sources |
-| 📋 Sales | CRM + HR |
+| Agent | Data Sources |
+|-------|-------------|
+| 👥 HR | HR Policies · Employee Handbook · IT Policy · Data Governance Policy · Policy PDFs |
+| 💰 Finance | + Q1/Q2/Q3 Financials · Budget Forecast (XLSX) · CRM PDF |
+| ⚙️ Engineering | + Server Logs · Security Incidents |
+| 🎯 Exec | All Sources + Meeting Transcripts |
+| 📋 Sales | + CRM PDF |
+
+*All agents inherit the HR/Policy docs. Rows show what each role adds on top.*
 """)
     st.success("FAISS Vector Store Active")
     st.caption("Audit → `audit_log.jsonl`")
@@ -364,10 +378,11 @@ st.markdown(
 )
 st.markdown("---")
 
-tab_chat, tab_eval, tab_monitor = st.tabs([
+tab_chat, tab_eval, tab_monitor, tab_approvals = st.tabs([
     "💬 Live Assistant",
     "📊 Evaluation Benchmark",
     "📡 Monitoring",
+    "📋 Approvals",
 ])
 
 
@@ -391,111 +406,98 @@ with tab_chat:
                 _render_confidence_trace(msg)
                 _render_pipeline_trace(msg)
 
-    # ── Pending approval card ──────────────────────────────────────────────────
-    if st.session_state.pending_approval:
-        pa = st.session_state.pending_approval
+    # ── My Pending Queries ─────────────────────────────────────────────────────
+    my_requests = aq.get_user_requests(selected_user_id)
+    active_requests = [r for r in my_requests if r["status"] != "completed"]
+    if active_requests:
+        pending_mine  = [r for r in active_requests if r["status"] == "pending"]
+        approved_mine = [r for r in active_requests if r["status"] == "approved"]
+        label = f"📬 My Pending Queries ({len(pending_mine)} awaiting)"
+        with st.expander(label, expanded=bool(approved_mine)):
+            for req in reversed(active_requests[-10:]):
+                status = req["status"]
+                icon   = "⏳" if status == "pending" else ("✅" if status == "approved" else "🚫")
+                st.markdown(f"**{icon} {req['question'][:80]}**")
+                st.caption(f"Submitted: {req['timestamp'][:16].replace('T',' ')} · Reason: {req['routing'].get('approval_reason','')}")
 
-        st.markdown(
-            "<div class='approval-card'>"
-            "<h4>⚠️ Approval Required — Sensitive Data Request</h4>"
-            f"<p><b>Query:</b> {pa['query']}</p>"
-            f"<p><b>Reason:</b> {pa['routing']['approval_reason']}</p>"
-            f"<p><b>Will route to:</b> "
-            f"{AGENT_ICONS.get(pa['routing']['routed_to'], '🤖')} "
-            f"{pa['routing']['routed_to'].upper()} AGENT</p>"
-            "</div>",
-            unsafe_allow_html=True,
-        )
-        btn_c1, btn_c2, _ = st.columns([1, 1, 3])
-        approve_clicked = btn_c1.button("✅ Approve", type="primary", use_container_width=True)
-        deny_clicked    = btn_c2.button("🚫 Deny",                    use_container_width=True)
+                if status == "pending":
+                    st.info("Awaiting approval from an exec — you'll see a Generate button here once approved.")
 
-        if approve_clicked or deny_clicked:
-            for m in st.session_state.messages:
-                if m.get("type") == "approval_request" and not m.get("resolved_status"):
-                    m["resolved_status"] = "approved" if approve_clicked else "denied"
+                elif status == "denied":
+                    st.error(f"Denied by {req['approver_name']} · {req.get('decided_at','')[:16].replace('T',' ')}")
 
-            if deny_clicked:
-                st.session_state.messages.append({
-                    "role": "assistant",
-                    "content": "🚫 Access to this query has been denied by an administrator.",
-                    "confidence": "N/A", "traceability": [],
-                })
-                st.session_state.pending_approval = None
-                st.rerun()
-
-            with st.spinner("Generating approved response…"):
-                routing = pa["routing"]
-                try:
-                    _t0 = time.time()
-                    with get_openai_callback() as cb:
-                        result = rag_app.invoke(
-                            _build_invoke_state(
-                                question=pa["query"],
-                                role=active_user["role"],
-                                chat_history=st.session_state.chat_history,
-                                approval_status="approved",
-                                routing_override={
-                                    "routed_to":         routing["routed_to"],
-                                    "query_complexity":  routing["query_complexity"],
-                                    "sub_questions":     routing["sub_questions"],
+                elif status == "approved":
+                    st.success(f"Approved by {req['approver_name']} · {req.get('decided_at','')[:16].replace('T',' ')}")
+                    btn_key = f"gen_{req['approval_id']}"
+                    if st.button("▶ Generate Answer", key=btn_key, type="primary"):
+                        routing = req["routing"]
+                        with st.spinner("Generating approved response…"):
+                            try:
+                                _t0 = time.time()
+                                with get_openai_callback() as cb:
+                                    result = rag_app.invoke(
+                                        _build_invoke_state(
+                                            question=req["question"],
+                                            role=req["requester_role"],
+                                            chat_history=st.session_state.chat_history,
+                                            approval_status="approved",
+                                            routing_override={
+                                                "routed_to":         routing["routed_to"],
+                                                "query_complexity":  routing["query_complexity"],
+                                                "sub_questions":     routing["sub_questions"],
+                                                "requires_approval": True,
+                                                "approval_reason":   routing["approval_reason"],
+                                                "routing_reason":    routing.get("routing_reason", ""),
+                                            },
+                                        ),
+                                        config={"configurable": {"thread_id": selected_user_id}},
+                                    )
+                                _latency_ms = int((time.time() - _t0) * 1000)
+                                token_data  = _get_token_data(cb)
+                                answer      = result.get("answer", "No answer generated.")
+                                confidence  = result.get("confidence_score", "N/A")
+                                traceability = result.get("traceability", [])
+                                st.session_state.messages.append({
+                                    "role": "assistant", "content": answer,
+                                    "confidence": confidence, "traceability": traceability,
+                                    "routed_to":        routing["routed_to"],
+                                    "query_complexity": routing["query_complexity"],
+                                    "sub_questions":    routing["sub_questions"],
                                     "requires_approval": True,
-                                    "approval_reason":   routing["approval_reason"],
-                                    "routing_reason":    routing.get("routing_reason", ""),
-                                },
-                            )
-                        )
-                    _latency_ms = int((time.time() - _t0) * 1000)
-                    token_data = _get_token_data(cb)
-
-                    answer       = result.get("answer", "No answer generated.")
-                    confidence   = result.get("confidence_score", "N/A")
-                    traceability = result.get("traceability", [])
-
-                    st.session_state.messages.append({
-                        "role": "assistant", "content": answer,
-                        "confidence": confidence, "traceability": traceability,
-                        "routed_to":        result.get("routed_to", routing["routed_to"]),
-                        "query_complexity": result.get("query_complexity", routing["query_complexity"]),
-                        "sub_questions":    result.get("sub_questions", routing["sub_questions"]),
-                        "requires_approval": True,
-                        "approval_status":  "approved",
-                        "approval_reason":  routing["approval_reason"],
-                        "routing_reason":   routing.get("routing_reason", ""),
-                        "role_used":        active_user["role"],
-                        "latency_ms":       _latency_ms,
-                        **token_data,
-                    })
-                    st.session_state.chat_history += [
-                        {"role": "user",      "content": pa["query"]},
-                        {"role": "assistant", "content": answer},
-                    ]
-                    st.session_state.chat_history = st.session_state.chat_history[-10:]
-                    st.session_state.session_cost   += token_data["estimated_cost_usd"]
-                    st.session_state.session_tokens += token_data["total_tokens"]
-
-                    write_audit_log({
-                        "timestamp":    datetime.datetime.now().isoformat(),
-                        "user_id":      selected_user_id,
-                        "user_name":    active_user["name"],
-                        "role":         active_user["role"],
-                        "department":   active_user["department"],
-                        "question":     pa["query"],
-                        "answer":       answer,
-                        "confidence":   confidence,
-                        "routed_to":    routing["routed_to"],
-                        "query_complexity": routing["query_complexity"],
-                        "approval":     "approved",
-                        "docs_retrieved": len(traceability),
-                        **token_data,
-                    })
-                except Exception as e:
-                    st.session_state.messages.append({
-                        "role": "assistant", "content": f"Error: {e}",
-                    })
-
-            st.session_state.pending_approval = None
-            st.rerun()
+                                    "approval_status":  "approved",
+                                    "approval_reason":  routing["approval_reason"],
+                                    "routing_reason":   routing.get("routing_reason", ""),
+                                    "role_used":        req["requester_role"],
+                                    "latency_ms":       _latency_ms,
+                                    **token_data,
+                                })
+                                st.session_state.chat_history += [
+                                    {"role": "user",      "content": req["question"]},
+                                    {"role": "assistant", "content": answer},
+                                ]
+                                st.session_state.chat_history = st.session_state.chat_history[-10:]
+                                st.session_state.session_cost   += token_data["estimated_cost_usd"]
+                                st.session_state.session_tokens += token_data["total_tokens"]
+                                write_audit_log({
+                                    "timestamp":        datetime.datetime.now().isoformat(),
+                                    "user_id":          selected_user_id,
+                                    "user_name":        active_user["name"],
+                                    "role":             req["requester_role"],
+                                    "department":       active_user.get("department", ""),
+                                    "question":         req["question"],
+                                    "answer":           answer,
+                                    "confidence":       confidence,
+                                    "routed_to":        routing["routed_to"],
+                                    "query_complexity": routing["query_complexity"],
+                                    "approval":         "approved",
+                                    "docs_retrieved":   len(traceability),
+                                    **token_data,
+                                })
+                                aq.mark_completed(req["approval_id"])
+                            except Exception as e:
+                                st.error(f"Generation error: {e}")
+                        st.rerun()
+                st.markdown("---")
 
     # ── Chat input ─────────────────────────────────────────────────────────────
     elif query := st.chat_input("Ask a question about the enterprise data…"):
@@ -514,7 +516,8 @@ with tab_chat:
                                 role=active_user["role"],
                                 chat_history=st.session_state.chat_history,
                                 approval_status="pending",
-                            )
+                            ),
+                            config={"configurable": {"thread_id": selected_user_id}},
                         )
                     _latency_ms = int((time.time() - _t0) * 1000)
                     token_data = _get_token_data(cb)
@@ -531,24 +534,28 @@ with tab_chat:
 
                     # ── Approval gate ──────────────────────────────────────────
                     if requires_appr and answer == SENTINEL_PENDING:
-                        st.session_state.messages.append({
-                            "type": "approval_request", "role": "assistant",
-                            "content": "⚠️ This query requires administrator approval.",
-                            "approval_reason": approval_reason,
-                        })
-                        st.session_state.pending_approval = {
-                            "query": query,
-                            "routing": {
+                        aq.submit(
+                            requester_id   = selected_user_id,
+                            requester_name = active_user["name"],
+                            requester_role = active_user["role"],
+                            question       = query,
+                            routing        = {
                                 "routed_to":        routed_to,
                                 "query_complexity": complexity,
                                 "sub_questions":    sub_qs,
                                 "approval_reason":  approval_reason,
                                 "routing_reason":   routing_reason,
                             },
-                        }
-                        st.markdown(
-                            f"⚠️ **Approval required** — {approval_reason}\n\n"
-                            "Use the **Approve / Deny** buttons below."
+                        )
+                        st.session_state.messages.append({
+                            "type": "approval_request", "role": "assistant",
+                            "content": "⏳ Your query has been queued for approval by an exec.",
+                            "approval_reason": approval_reason,
+                        })
+                        st.info(
+                            f"⏳ **Queued for approval** — {approval_reason}\n\n"
+                            "An exec will review this in the **Approvals** tab. "
+                            "Check **My Pending Queries** above for status updates."
                         )
                         st.rerun()
 
@@ -1108,3 +1115,74 @@ with tab_monitor:
             mime="text/csv",
             use_container_width=True,
         )
+
+
+# ═══════════════════════════════════════════════════════════════════════════════
+#  TAB 4 — APPROVALS  (exec-role users only can decide; anyone can view)
+# ═══════════════════════════════════════════════════════════════════════════════
+with tab_approvals:
+    st.subheader("📋 Approval Queue")
+    st.caption(
+        "Sensitive queries submitted by users are held here until an **exec** approves or denies them. "
+        "The requester cannot approve their own query."
+    )
+
+    is_approver = aq.can_approve(active_user["role"])
+    if not is_approver:
+        st.warning(
+            f"You are logged in as **{active_user['name']}** ({active_user['role'].upper()}). "
+            "Only **admin**, **exec**, or the relevant department role can approve requests."
+        )
+
+    if st.button("🔄 Refresh", key="refresh_approvals"):
+        st.rerun()
+
+    pending  = aq.get_pending()
+    all_reqs = aq._load()
+    decided  = [r for r in all_reqs if r["status"] != "pending"]
+
+    # ── Pending requests ───────────────────────────────────────────────────────
+    st.markdown(f"### ⏳ Pending ({len(pending)})")
+    if not pending:
+        st.info("No pending requests — all caught up.")
+    else:
+        for req in pending:
+            routing = req["routing"]
+            with st.container(border=True):
+                col_info, col_btns = st.columns([3, 1])
+                with col_info:
+                    st.markdown(f"**{req['question']}**")
+                    st.caption(
+                        f"From: **{req['requester_name']}** ({req['requester_role'].upper()}) · "
+                        f"Submitted: {req['timestamp'][:16].replace('T', ' ')} · "
+                        f"Reason: _{routing.get('approval_reason', '')}_ · "
+                        f"Agent: {routing.get('routed_to','').upper()}"
+                    )
+                with col_btns:
+                    if aq.can_approve_request(active_user["role"], selected_user_id, req):
+                        if st.button("✅ Approve", key=f"ap_{req['approval_id']}", type="primary", use_container_width=True):
+                            aq.decide(req["approval_id"], "approved", selected_user_id, active_user["name"])
+                            st.success("Approved.")
+                            st.rerun()
+                        if st.button("🚫 Deny", key=f"dn_{req['approval_id']}", use_container_width=True):
+                            aq.decide(req["approval_id"], "denied", selected_user_id, active_user["name"])
+                            st.error("Denied.")
+                            st.rerun()
+                    elif req["requester_id"] == selected_user_id:
+                        st.caption("⛔ Cannot approve your own query")
+                    else:
+                        st.caption("No approval authority for this query")
+
+    # ── Decision history ───────────────────────────────────────────────────────
+    st.markdown("---")
+    st.markdown(f"### 📜 Decision History ({len(decided)})")
+    if not decided:
+        st.info("No decisions made yet.")
+    else:
+        for req in reversed(decided[-20:]):
+            icon = "✅" if req["status"] == "approved" else "🚫"
+            st.markdown(
+                f"{icon} **{req['question'][:80]}** — "
+                f"_{req['requester_name']}_ → decided by **{req['approver_name']}** "
+                f"on {req.get('decided_at','')[:16].replace('T',' ')}"
+            )

@@ -1,20 +1,102 @@
-department,revenue,expenses,profit,notes,region
-engineering,0,1500000,-1500000,Q3 Server infrastructure scaling costs,NA
-finance,0,200000,-200000,Software licenses and audit fees,Global
-sales,5000000,800000,4200000,Strong Q3 enterprise sales growth,NA
-marketing,0,600000,-600000,Ad spend for new product launch,Global
-sales,2000000,300000,1700000,APAC region expansion success,APAC
-sales,3500000,500000,3000000,EU compliance upgrades hit sales slightly,EU
-marketing,0,250000,-250000,Local influencer campaigns,APAC
-marketing,0,300000,-300000,Trade show sponsorships,EU
-engineering,0,500000,-500000,Datacenter maintenance,EU
-engineering,0,700000,-700000,R&D on new AI features,NA
-hr,0,150000,-150000,Recruiting agency fees,Global
-hr,0,50000,-50000,Annual employee wellness program,NA
-operations,0,400000,-400000,Logistics and shipping overhead,NA
-operations,0,200000,-200000,Office rent and utilities,EU
-sales,1200000,150000,1050000,Emerging markets growth,LATAM
-marketing,0,100000,-100000,Social media ads,LATAM
-engineering,0,300000,-300000,Cloud storage expansion,APAC
-finance,0,50000,-50000,Tax consulting fees,EU
-operations,0,120000,-120000,Supply chain disruptions cost,APAC
+Department,Category,Revenue,Expenses,Profit,Region,Notes
+Sales,Enterprise deals,5000000,890000,4110000,NA,Three large enterprise deals closed before Sep 30
+Sales,SMB deals,1380000,365000,1015000,APAC,APAC SMB segment accelerating
+Sales,Renewals,2750000,245000,2505000,EU,EU renewal rate 96%
+Sales,New logos,1240000,445000,795000,LATAM,Mexico deal closed; Chile prospect active
+Sales,Channel partners,890000,225000,665000,NA,Partner-sourced pipeline up 28%
+Sales,Professional services,680000,195000,485000,EU,Four enterprise implementations in Q3
+Sales,Upsell / expansion,1580000,165000,1415000,NA,Expansion ARR now 34% of total
+Sales,Trial conversions,410000,95000,315000,APAC,Trial-to-paid rate 27%; best ever
+Engineering,Infrastructure,0,920000,-920000,NA,Project Atlas completed — savings realised
+Engineering,R&D,0,850000,-850000,NA,AI R&D overrun approved by CEO in August
+Engineering,Cloud,0,195000,-195000,NA,Cloud spend optimised post-Atlas migration
+Engineering,Security,0,188000,-188000,NA,Penetration test Q3; new SIEM rules
+Engineering,DevOps tooling,0,118000,-118000,NA,GitOps workflow fully adopted
+Finance,Operations,0,445000,-445000,NA,ERP upgrade completed
+Finance,FP&A,0,168000,-168000,NA,Q3 board and Series B prep materials
+Finance,Audit & compliance,0,88000,-88000,NA,Ongoing compliance monitoring
+Finance,Treasury,0,52000,-52000,NA,EUR/GBP hedging; interest income up
+HR,Recruitment,0,312000,-312000,NA,22 roles filled in Q3; attrition 3.8%
+HR,Benefits,0,755000,-755000,NA,Health plan; retention bonus programme launched
+HR,L&D,0,108000,-108000,NA,Conf attendance and online courses
+HR,Payroll ops,0,60000,-60000,NA,Payroll stable; no incidents
+Marketing,Digital campaigns,1720000,745000,975000,NA,Q3 campaign highest ROAS to date
+Marketing,Events,180000,145000,35000,NA,Industry conference sponsorship
+Marketing,Content & brand,0,128000,-128000,NA,Thought leadership series launched
+Marketing,PR,0,88000,-88000,NA,Series B announcement preparation
+Legal,Outside counsel,0,285000,-285000,NA,Series B legal work accelerating
+Legal,Compliance,0,112000,-112000,NA,Privacy by design review for new features
+Legal,IP & patents,0,72000,-72000,NA,Four additional patent applications
+IT,SaaS licences,0,368000,-368000,NA,Additional seats for new hires
+IT,Hardware,0,212000,-212000,NA,42 new hire laptops + conference room AV
+IT,Networking,0,85000,-85000,NA,HQ network redundancy upgrade
+IT,Support,0,115000,-115000,NA,Helpdesk SLA 94%; CSAT 4.7/5
+Operations,Facilities,0,475000,-475000,NA,HQ lease renewal; LATAM office scoped
+Operations,Travel & expenses,0,218000,-218000,NA,Series B roadshow travel
+Operations,Office supplies,0,30000,-30000,NA,General consumables
+Customer Success,CSM headcount,0,595000,-595000,NA,11 CSMs; VP CS hired
+Customer Success,Onboarding,0,138000,-138000,NA,31 new customers onboarded
+Customer Success,Support tooling,0,62000,-62000,NA,AI-assisted ticket routing piloted
+Product,Product management,0,460000,-460000,NA,6 PMs; new squad model adopted
+Product,UX & design,0,275000,-275000,NA,Design system v2 released
+Product,User research,0,95000,-95000,NA,Jobs-to-be-done interviews conducted
+Research,Applied ML,0,445000,-445000,NA,Production ML pipeline; inference costs tracked
+Research,Data science,0,235000,-235000,NA,Churn prediction model in production
+Executive,Leadership,0,545000,-545000,NA,C-suite salaries Q3
+Executive,Board & governance,0,105000,-105000,NA,Board meeting and Series B advisory
+Executive,Strategic initiatives,0,212000,-212000,NA,Series B roadshow preparation
+Sales,Government sector,1050000,268000,782000,NA,Three federal agency contracts
+Sales,Healthcare vertical,920000,228000,692000,NA,Healthcare vertical now $3M ARR
+Sales,Education vertical,510000,138000,372000,NA,University consortium expanded
+Engineering,Data engineering,0,248000,-248000,NA,Real-time data pipeline deployed
+Engineering,QA & testing,0,148000,-148000,NA,Test coverage at 84%; regression suite
+Finance,Tax,0,102000,-102000,NA,Q3 estimated tax payment
+Finance,Accounts receivable,0,48000,-48000,NA,DSO further reduced to 33 days
+HR,DEI programmes,0,72000,-72000,NA,DEI council formed; targets set
+HR,Employee relations,0,52000,-52000,NA,Retention bonus programme launched
+Marketing,Analyst relations,0,95000,-95000,NA,Gartner Magic Quadrant submission
+Marketing,Partner marketing,0,128000,-128000,NA,Partner summit hosted — 45 attendees
+Legal,Employment law,0,82000,-82000,NA,Employment handbook updated
+IT,Cybersecurity,0,212000,-212000,NA,Zero-trust network access piloted
+IT,Data management,0,118000,-118000,NA,Data quality framework deployed
+Operations,Insurance,0,238000,-238000,NA,Cyber insurance reviewed; limit increased
+Operations,Logistics,0,75000,-75000,NA,LATAM office hardware procurement
+Customer Success,Renewals ops,0,88000,-88000,NA,Q3 renewals $2.75M; 96% on-time
+Customer Success,Community,0,62000,-62000,NA,Community grows to 820 members
+Product,Analytics,0,115000,-115000,NA,Product analytics maturity level 3
+Research,Infrastructure research,0,175000,-175000,NA,Edge inference feasibility study
+Executive,Investor relations,0,145000,-145000,NA,Series B investor meetings — 14 firms
+Sales,Mid-market,2180000,478000,1702000,EU,EU mid-market team fully ramped
+Sales,Strategic accounts,2980000,368000,2612000,NA,Strategic accounts growing 30% YoY
+Engineering,Platform engineering,0,398000,-398000,NA,Internal platform adopted by all squads
+Engineering,Mobile,0,242000,-242000,NA,Mobile DAU up 45% since v2 launch
+Finance,Accounts payable,0,38000,-38000,NA,AP process fully automated
+HR,Workforce planning,0,75000,-75000,NA,Q4 and FY27 headcount plan submitted
+Marketing,Product marketing,0,195000,-195000,NA,AI features launch campaign
+Legal,Data privacy,0,92000,-92000,NA,LATAM data residency requirements assessed
+IT,Identity & access,0,128000,-128000,NA,Privileged access management fully deployed
+Operations,Sustainability,0,55000,-55000,NA,Carbon neutral target set for FY27
+Customer Success,Escalations,0,72000,-72000,NA,Escalation response time < 2 hours
+Product,Mobile product,0,175000,-175000,NA,Mobile app rating 4.8/5 on both stores
+Research,NLP research,0,278000,-278000,NA,LLM fine-tuning for vertical use cases
+Executive,Communications,0,88000,-88000,NA,Series B announcement comms prepared
+Sales,Fintech vertical,780000,185000,595000,NA,Fintech vertical $2.5M ARR
+Sales,Retail vertical,595000,155000,440000,NA,Retail analytics now generally available
+Engineering,Reliability,0,198000,-198000,NA,99.92% uptime in Q3; SRE team mature
+Finance,Financial reporting,0,105000,-105000,NA,Q3 results; FY forecast updated
+HR,Compensation & benefits ops,0,78000,-78000,NA,Q4 merit increase planning begins
+Marketing,Social media,0,75000,-75000,NA,Social reach 2.3M impressions in Q3
+Legal,Vendor contracts,0,65000,-65000,NA,Major vendor renegotiations completed
+IT,Collaboration tools,0,142000,-142000,NA,Video conferencing hardware refreshed
+Operations,Fleet & assets,0,52000,-52000,NA,Asset register fully digitised
+Customer Success,Training & enablement,0,98000,-98000,NA,Customer certifications launched
+Product,Growth product,0,215000,-215000,NA,Onboarding completion rate 84%
+Research,Computer vision,0,238000,-238000,NA,OCR model processes 50K docs/day
+Executive,Strategy consulting,0,312000,-312000,NA,Series B strategy finalised
+Sales,Nonprofit vertical,295000,92000,203000,NA,Nonprofit ARR exceeds $1M
+Engineering,API platform,0,298000,-298000,NA,Public API v2 GA; 110 partners integrated
+Finance,Risk management,0,75000,-75000,NA,Enterprise risk appetite statement approved
+HR,HR systems,0,125000,-125000,NA,Workday analytics module deployed
+Marketing,Demand generation,0,355000,-355000,NA,"MQL target 3,200; achieved 3,580"
+IT,Backup & DR,0,115000,-115000,NA,DR plan updated; annual test passed
+Customer Success,Health scoring,0,65000,-65000,NA,Health score model v2 deployed

@@ -14,6 +14,7 @@ shows interviewers you understand HOW the metric works.
 """
 
 import time
+import uuid
 import logging
 from dataclasses import dataclass
 from typing import List, Any
@@ -24,8 +25,8 @@ from pydantic import BaseModel, Field
 
 logger = logging.getLogger(__name__)
 
-# ── Shared LLM ────────────────────────────────────────────────────────────────
-_llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+# ── Separate LLMs: gpt-5-mini judges answers from gpt-4o-mini to avoid bias ──
+_llm = ChatOpenAI(model="gpt-5-mini", temperature=0)
 
 
 # ── Pydantic schemas for structured LLM output ────────────────────────────────
@@ -218,21 +219,24 @@ def evaluate_question(question: str, role: str, graph_app: Any) -> EvalResult:
     """Run the full RAG pipeline + all three evaluation metrics for one question."""
     t0 = time.time()
     try:
-        result = graph_app.invoke({
-            "question":          question,
-            "user_role":         role,
-            "chat_history":      [],
-            "documents":         [],
-            "answer":            "",
-            "confidence_score":  "",
-            "traceability":      [],
-            "routed_to":         "",
-            "query_complexity":  "simple",
-            "sub_questions":     [],
-            "requires_approval": False,
-            "approval_status":   "approved",
-            "approval_reason":   "",
-        })
+        result = graph_app.invoke(
+            {
+                "question":          question,
+                "user_role":         role,
+                "chat_history":      [],
+                "documents":         [],
+                "answer":            "",
+                "confidence_score":  "",
+                "traceability":      [],
+                "routed_to":         "",
+                "query_complexity":  "simple",
+                "sub_questions":     [],
+                "requires_approval": False,
+                "approval_status":   "approved",
+                "approval_reason":   "",
+            },
+            config={"configurable": {"thread_id": str(uuid.uuid4())}},
+        )
         latency_ms = int((time.time() - t0) * 1000)
 
         answer = result.get("answer", "")

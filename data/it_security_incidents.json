@@ -1,0 +1,236 @@
+[
+  {
+    "timestamp": "2026-03-02T09:14:22Z",
+    "level": "CRITICAL",
+    "service": "auth-service",
+    "message": "Brute-force attack detected on admin login endpoint. 2,340 failed attempts from IP 185.220.101.47 in 4 minutes. IP blocked via WAF rule WAF-4421.",
+    "resolution": "IP range 185.220.101.0/24 added to blocklist. MFA enforcement tightened for all admin accounts.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-03-08T14:33:01Z",
+    "level": "HIGH",
+    "service": "data-pipeline",
+    "message": "ETL job failed: data-pipeline-nightly crashed during financial report aggregation. OOM error on worker node dp-worker-3. 6 hours of financial data not processed.",
+    "resolution": "Worker node memory limit increased from 8GB to 16GB. Job rerun successfully at 16:45Z.",
+    "affected_users": 4,
+    "downtime_minutes": 132
+  },
+  {
+    "timestamp": "2026-03-15T02:01:45Z",
+    "level": "HIGH",
+    "service": "backup-service",
+    "message": "Nightly backup job timed out after 6 hours. Database snapshot for prod-db-primary incomplete. Last successful full backup: 2026-03-14T02:00Z.",
+    "resolution": "Backup window extended. Incremental backup strategy implemented. Full backup verified at 2026-03-16T02:00Z.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-04-11T10:22:17Z",
+    "level": "CRITICAL",
+    "service": "payment-gateway",
+    "message": "PCI-DSS violation alert: payment card data detected in application logs on log-server-2. Logs written by payment-service v2.3.1 before masking fix was deployed.",
+    "resolution": "Log-server-2 immediately isolated. Affected log files purged. payment-service patched to v2.3.2 with PII masking. Security team notified. Compliance report filed.",
+    "affected_users": 0,
+    "downtime_minutes": 45
+  },
+  {
+    "timestamp": "2026-04-18T16:55:30Z",
+    "level": "MEDIUM",
+    "service": "email-service",
+    "message": "SMTP relay rejection rate increased to 34%. SendGrid API key rate-limited due to bulk notification job sending 180K emails in 10 minutes.",
+    "resolution": "Notification job throttled to 5K emails/minute. SendGrid plan upgraded. Delivery backlog cleared within 2 hours.",
+    "affected_users": 1240,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-05-05T08:10:00Z",
+    "level": "HIGH",
+    "service": "api-gateway",
+    "message": "API gateway latency spike: p99 latency reached 8,200ms (SLA: 2,000ms). Root cause: upstream ML inference service returning 503 due to GPU OOM on ml-worker-1.",
+    "resolution": "ML inference service autoscaler triggered. ml-worker-2 provisioned. Latency normalised within 22 minutes.",
+    "affected_users": 380,
+    "downtime_minutes": 22
+  },
+  {
+    "timestamp": "2026-05-14T08:23:11Z",
+    "level": "HIGH",
+    "service": "payment-gateway",
+    "message": "Connection timeout to external Stripe API. Stripe status page confirms degraded API performance in US-East region.",
+    "resolution": "Retry logic engaged. Connection restored after 14 minutes. No transactions lost.",
+    "affected_users": 0,
+    "downtime_minutes": 14
+  },
+  {
+    "timestamp": "2026-05-14T09:41:05Z",
+    "level": "WARNING",
+    "service": "database",
+    "message": "High CPU utilization detected on replica-db-2 (94%). Slow query log shows unoptimised JOIN in reporting dashboard (query_id: rpt-8821, execution time 47s).",
+    "resolution": "Query optimised. Auto-scaling triggered. replica-db-3 added to cluster.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-05-14T11:15:33Z",
+    "level": "ERROR",
+    "service": "frontend",
+    "message": "Unhandled exception in React component UserProfile. TypeError: Cannot read properties of undefined (reading 'avatarUrl'). Affected users on profile edit flow.",
+    "resolution": "Null check added. Hotfix deployed to production at 12:05Z.",
+    "affected_users": 67,
+    "downtime_minutes": 50
+  },
+  {
+    "timestamp": "2026-05-14T13:22:44Z",
+    "level": "WARNING",
+    "service": "auth-service",
+    "message": "User 'charlie' triggered 5 consecutive failed login attempts. Account temporarily locked per security policy. No brute-force pattern detected — likely forgot password.",
+    "resolution": "Account unlocked after password reset via self-service portal.",
+    "affected_users": 1,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-05-14T14:55:20Z",
+    "level": "WARNING",
+    "service": "email-service",
+    "message": "SMTP connection timeout to Office 365 relay. 23 outbound emails queued. Intermittent DNS resolution failure on smtp.office365.com.",
+    "resolution": "DNS cache flushed. Backup SMTP relay (SendGrid) activated. All queued emails delivered.",
+    "affected_users": 23,
+    "downtime_minutes": 8
+  },
+  {
+    "timestamp": "2026-06-03T03:30:00Z",
+    "level": "CRITICAL",
+    "service": "database",
+    "message": "prod-db-primary disk utilisation reached 97%. Write operations beginning to fail. Root cause: unarchived audit logs consuming 340GB unexpectedly.",
+    "resolution": "Audit logs archived to cold storage (S3 Glacier). Disk freed to 61% utilisation. Automated archiving policy implemented.",
+    "affected_users": 142,
+    "downtime_minutes": 18
+  },
+  {
+    "timestamp": "2026-06-12T03:15:00Z",
+    "level": "HIGH",
+    "service": "auth-service",
+    "message": "Credential stuffing attack detected. 8,400 failed login attempts across 1,200 unique accounts over 90 minutes. Attempts originated from 340 distinct IPs across 18 countries (botnet pattern). No accounts successfully compromised.",
+    "resolution": "CAPTCHA enforcement enabled for all login attempts from unrecognised devices. Bot-signature IP ranges blocked at WAF. Affected user accounts force-re-authenticated. Security team alerted.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-06-18T11:40:22Z",
+    "level": "HIGH",
+    "service": "file-storage",
+    "message": "Unauthorised bulk download attempt detected. Service account svc-reporting-legacy attempted to download 28GB of customer data files via the internal S3 API. Access pattern inconsistent with normal usage (2MB/day average).",
+    "resolution": "Service account suspended immediately. Investigation confirmed: legacy ETL script misconfigured after recent infrastructure change, not malicious. Script corrected. Service account re-provisioned with least-privilege permissions.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-06-25T14:30:00Z",
+    "level": "MEDIUM",
+    "service": "api-gateway",
+    "message": "API abuse detected: single API key (belonging to trial account trial-user-8821) made 94,000 API calls in 6 hours, exceeding the 10,000/day rate limit by 9.4×. Endpoint targeted: /api/v2/search.",
+    "resolution": "API key suspended. Rate limiting rules hardened for trial accounts (1,000 calls/hour hard cap). DDoS protection rules updated. Account reviewed — determined to be scraping attempt, not legitimate trial use. Account terminated.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-07-03T09:05:00Z",
+    "level": "CRITICAL",
+    "service": "infrastructure",
+    "message": "Privilege escalation detected: engineer account eng-dev-12 (Ivan) executed an undocumented IAM role assume-role on prod-db-primary outside change management process. Admin-level read access to production database obtained without approval.",
+    "resolution": "Session terminated immediately. Access revoked. Ivan interviewed — confirmed accidental use of wrong AWS profile (dev vs prod). No data exfiltrated. IAM policy updated to require MFA step-up for prod database access. Incident documented for SOC2 evidence.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-07-10T16:20:00Z",
+    "level": "HIGH",
+    "service": "ml-inference",
+    "message": "ML model serving instability: ml-worker-1 checkpoint load failed due to corrupted model file in S3. Error rate for AI-powered features spiked to 18% for 35 minutes. Affected product features: smart search, document summarisation, anomaly detection.",
+    "resolution": "Traffic rerouted to ml-worker-2. Corrupted checkpoint identified and replaced from previous verified snapshot. ml-worker-1 restored. Root cause: incomplete S3 multipart upload during model push. Upload verification step added to CI/CD pipeline.",
+    "affected_users": 215,
+    "downtime_minutes": 35
+  },
+  {
+    "timestamp": "2026-07-22T08:55:00Z",
+    "level": "MEDIUM",
+    "service": "email-service",
+    "message": "Phishing email impersonating Asdon IT sent to 12 employees from external domain 'asdon-helpdesk.net'. Email requested credentials via fake IT portal link. 2 employees clicked the link; 0 entered credentials (link was already taken down).",
+    "resolution": "Phishing domain reported and taken down within 2 hours. All 12 targeted employees notified. 2 employees who clicked link had passwords force-reset as precaution. Security awareness training reminder issued company-wide. Domain blocklist updated.",
+    "affected_users": 2,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-08-04T21:30:00Z",
+    "level": "HIGH",
+    "service": "vpn",
+    "message": "VPN certificate expiry: Site-to-site VPN tunnel between HQ and Singapore office expired at 21:30Z, causing complete network outage for Singapore office. Expiry was 7 days past the scheduled renewal alert.",
+    "resolution": "Certificate renewed remotely. VPN tunnel restored at 22:05Z. Root cause: renewal alert email routed to a decommissioned mailbox alias. Alert routing updated. Certificate renewal added to automated monitoring with 30-day and 7-day alerts.",
+    "affected_users": 12,
+    "downtime_minutes": 35
+  },
+  {
+    "timestamp": "2026-08-14T10:15:00Z",
+    "level": "MEDIUM",
+    "service": "payment-gateway",
+    "message": "Suspicious transaction pattern: 42 micro-transactions of $0.01 processed against a single corporate credit card (card ending 4521) over 18 minutes. Pattern consistent with card validity testing (carding attack).",
+    "resolution": "Card flagged and suspended. Issuing bank notified. Fraud rules updated: block any card making more than 5 transactions under $1 in a 10-minute window. Card validation endpoint rate-limited to 3 attempts per card per hour.",
+    "affected_users": 1,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-08-20T14:00:00Z",
+    "level": "LOW",
+    "service": "auth-service",
+    "message": "Security audit finding: 14 user accounts have not rotated passwords in over 180 days, violating the 90-day password rotation policy. Accounts identified during quarterly audit.",
+    "resolution": "Affected accounts flagged. Users notified via email with 5-day grace period to rotate passwords voluntarily. After grace period, system-forced password reset applied to remaining non-compliant accounts (7 accounts). Policy enforcement automation added.",
+    "affected_users": 14,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-08-28T03:00:00Z",
+    "level": "HIGH",
+    "service": "data-pipeline",
+    "message": "Data pipeline job data-pipeline-nightly failed during customer data aggregation. Root cause: schema migration applied in staging not yet applied in production. Mismatch in 'customer_tier' column type (VARCHAR vs ENUM). 8 hours of customer analytics not processed.",
+    "resolution": "Schema migration applied to production (migration-2026-08-28-001). Data pipeline rerun from last successful checkpoint. 8 hours of data reprocessed successfully. Pre-production schema validation check added to deployment pipeline.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-09-08T16:45:00Z",
+    "level": "MEDIUM",
+    "service": "file-storage",
+    "message": "Misconfigured S3 bucket policy discovered: bucket asdon-internal-docs-staging had public read access enabled. Bucket contained staging environment configuration files and mock customer data (not real PII). Exposed for an estimated 72 hours.",
+    "resolution": "Bucket policy corrected to private immediately. Contents audited — no real PII confirmed. Automated S3 bucket policy audit added to weekly security scan. All S3 buckets now checked for public access on a daily basis.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-09-15T11:20:00Z",
+    "level": "HIGH",
+    "service": "auth-service",
+    "message": "Suspicious login: executive account diana@asdon.com logged in from an unrecognised IP address (45.33.32.156, geolocation: Romania) at 11:20Z. Diana was confirmed to be in the London office at that time.",
+    "resolution": "Session terminated immediately. Diana's account password and MFA tokens force-reset. Account access temporarily locked pending identity verification. Investigation confirmed: attempt was likely credential stuffing using a previously leaked password hash from an unrelated breach. No internal data accessed.",
+    "affected_users": 1,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-09-22T09:00:00Z",
+    "level": "MEDIUM",
+    "service": "api-gateway",
+    "message": "Deprecated API endpoint /api/v1/export still receiving 3,200 requests/day from external partners despite deprecation notice issued 6 months ago. Endpoint scheduled for removal in Q4 but traffic volume is higher than expected.",
+    "resolution": "Partner outreach conducted. 4 partners identified still using v1 endpoint. Migration support provided. Sunset date extended by 30 days to allow migration. v1 endpoint traffic now monitored with alert if >100 req/day after October 31.",
+    "affected_users": 0,
+    "downtime_minutes": 0
+  },
+  {
+    "timestamp": "2026-09-30T02:30:00Z",
+    "level": "HIGH",
+    "service": "database",
+    "message": "Unexpected full table scan on prod-db-primary: query SELECT * FROM audit_logs WHERE created_at > '2026-01-01' executed without index (audit_logs table has 1.2B rows). Query ran for 38 minutes, consuming 85% of primary DB CPU. Write latency increased 12× during the scan.",
+    "resolution": "Query killed manually. Index added on audit_logs(created_at). Query rerun with index: 0.4 seconds. Root cause: new compliance reporting script deployed without DBA review. DBA review now required for all queries touching tables over 500M rows.",
+    "affected_users": 28,
+    "downtime_minutes": 38
+  }
+]

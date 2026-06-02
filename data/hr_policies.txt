@@ -1,25 +1,405 @@
-Employee Handbook - Q3 2026
----------------------------
-Welcome to the company!
+HR POLICIES — ASDON GROUP
+==========================
+Version 3.2 | Effective January 2026
+Maintained by: People & Culture Team | hr@asdon.com
 
-**1. Paid Time Off (PTO) & Leave**
-All employees are entitled to 20 days of Paid Time Off (PTO) per year.
-Sick leave is provided as needed up to 10 days per year.
-Maternity and paternity leave is fully paid for up to 16 weeks for primary caregivers and 8 weeks for secondary caregivers.
+This document is the authoritative source for all HR policies at Asdon Group. Where conflicts exist with other documents (e.g., the Employee Handbook), this document takes precedence.
 
-**2. Work Hours & Remote Work**
-Working hours are flexible but core hours are 10 AM to 3 PM EST.
-Remote Work Policy: Employees are allowed to work fully remotely. However, a stipend of $100/month is provided for home internet and office supplies. 
-If visiting the office, please book a hot desk 24 hours in advance.
+─────────────────────────────────────────────────────────────────────────────
+SECTION 1: EMPLOYMENT TERMS
+─────────────────────────────────────────────────────────────────────────────
 
-**3. Reimbursements & Benefits**
-Reimbursement policy: Up to $500/year for wellness and learning, open to all employees.
-Health insurance is fully covered for the employee, with 80% coverage for dependents.
-401(k) matching is provided up to 5% of your base salary.
+1.1 Employment Classifications
+Employees are classified as:
+  • Full-time (FTE): 40 hours/week, eligible for all benefits.
+  • Part-time: Under 32 hours/week, eligible for pro-rated benefits where noted.
+  • Fixed-term contract: Benefits as specified in the contract letter.
+  • Contractor / Consultant: Not eligible for company benefits. Must have a signed MSA.
 
-**4. Performance & Conduct**
-Performance reviews occur bi-annually in June and December. 
-Promotions are strictly merit-based and require manager sponsorship.
-Code of Conduct: Harassment, discrimination, and retaliation are strictly prohibited. Violations lead to immediate disciplinary action.
+1.2 Probationary Period
+All new full-time hires serve a 90-day probationary period. During this period:
+  • Performance is reviewed at 30, 60, and 90 days.
+  • Either party may terminate employment with 2 weeks' notice.
+  • Full benefits are active from Day 1, except the equity cliff (see Section 5.4).
 
-For any HR issues, contact HR at hr@example.com.
+1.3 Background Checks
+All offers are conditional on a satisfactory background check, including:
+  • Criminal record check (jurisdiction-specific)
+  • Employment history verification (last 5 years)
+  • Education credential verification
+  • Credit check (roles with financial signing authority only)
+
+─────────────────────────────────────────────────────────────────────────────
+SECTION 2: WORKING HOURS & FLEXIBILITY
+─────────────────────────────────────────────────────────────────────────────
+
+2.1 Core Hours
+Asdon operates a hybrid-flexible model. Employees must be available during core
+collaboration hours: 10:00 AM – 3:00 PM EST, Monday to Friday. Cross-time-zone
+scheduling uses EST as the reference timezone.
+
+2.2 Full-time Hours
+Standard full-time employees work 40 hours per week. Working beyond 40 hours
+requires prior manager approval and is compensated as:
+  • Non-exempt employees: 1.5× hourly rate for hours over 40/week.
+  • Exempt employees: TOIL (Time Off in Lieu) at manager discretion.
+
+2.3 Remote Work Policy
+Remote work is permitted for all roles. Employees may work from any location within
+their country of employment without prior approval. Working from outside the country
+of employment requires prior written approval from both the manager and HR (visa and
+tax compliance reasons). A monthly remote work stipend of $100/month is provided
+to all FTEs to cover internet and home office expenses. Claims are not required —
+the stipend is paid automatically via payroll.
+
+2.4 Office Access
+Asdon offices are open Monday–Friday, 8 AM – 7 PM local time. Badge access is
+required. Visitors must be pre-registered via the Envoy system. Hot desks must be
+booked at least 24 hours in advance via the office portal.
+
+─────────────────────────────────────────────────────────────────────────────
+SECTION 3: TIME OFF & LEAVE
+─────────────────────────────────────────────────────────────────────────────
+
+3.1 Paid Time Off (PTO)
+All full-time employees accrue 20 days of PTO per calendar year at a rate of
+1.67 days per month. PTO balances may not be carried over beyond 5 days at
+year-end. Year-end balances above 5 days are forfeited (not paid out), except
+where prohibited by local law.
+
+PTO requests of 3 or more consecutive days require manager approval at least
+5 business days in advance. Requests of fewer than 3 days require approval
+48 hours in advance wherever practicable.
+
+3.2 Sick Leave
+Employees are entitled to 10 days of paid sick leave per calendar year. Sick
+leave is not accrued — the full entitlement is available from January 1 each year
+(or from the date of hire for new employees, pro-rated). A doctor's note is
+required for any sick absence exceeding 3 consecutive days. Unused sick leave does
+not carry over and is not paid out on termination.
+
+3.3 Public Holidays
+Employees observe the public holidays for their country of employment. US employees
+receive 11 federal holidays per year. UK employees receive 8 bank holidays.
+Employees required to work on a public holiday receive a substitute day off within
+30 days, to be agreed with their manager.
+
+3.4 Parental Leave
+Primary caregiver: 16 weeks fully paid parental leave.
+Secondary caregiver: 8 weeks fully paid parental leave.
+Leave may commence up to 4 weeks before the expected birth/adoption date.
+Leave must be completed within 12 months of birth or adoption.
+Employees returning from parental leave are entitled to return to the same or
+substantially similar role. If the role has been eliminated during their absence,
+HR must offer an equivalent alternative before any redundancy process can begin.
+
+3.5 Bereavement Leave
+Immediate family (spouse/partner, parent, sibling, child): 5 paid days.
+Extended family (grandparent, in-law, aunt/uncle): 2 paid days.
+Additional unpaid leave may be granted at manager discretion.
+Bereavement leave does not count against sick leave or PTO balances.
+
+3.6 Jury Duty & Civic Leave
+Employees called for jury duty or other civic obligations (e.g., electoral duties)
+receive paid leave for the duration of their service. Employees must notify their
+manager and HR within 3 business days of receiving a summons.
+
+3.7 Medical / Long-term Leave (FMLA and equivalents)
+Employees eligible under the Family and Medical Leave Act (US) or equivalent local
+legislation may take up to 12 weeks of unpaid, job-protected leave per year.
+Company-provided health insurance continues during approved FMLA leave. Employees
+on long-term medical leave after exhausting paid sick leave may apply to the
+company's short-term disability (STD) programme, which pays 60% of base salary
+for up to 13 weeks.
+
+─────────────────────────────────────────────────────────────────────────────
+SECTION 4: PERFORMANCE MANAGEMENT
+─────────────────────────────────────────────────────────────────────────────
+
+4.1 Review Cycle
+Asdon operates a bi-annual formal review cycle:
+  • Mid-year review: Conducted in June.
+  • Year-end review: Conducted in December.
+Both reviews are conducted in Asdon's performance management system (Workday).
+Ratings are calibrated at the department and company level to ensure consistency.
+
+4.2 Rating Scale
+  5 – Exceptional: Consistently exceeds all expectations; significant impact above level.
+  4 – Exceeds Expectations: Regularly delivers above expectations; role model.
+  3 – Meets Expectations: Delivers consistently at the expected level of the role.
+  2 – Partially Meets Expectations: Gaps in delivery or behaviour; improvement needed.
+  1 – Does Not Meet Expectations: Significant performance concerns; PIP required.
+
+Ratings of 1 or 2 trigger a Performance Improvement Plan (PIP). See Section 7.
+
+4.3 Quarterly Check-ins
+In addition to formal reviews, managers must conduct structured quarterly 1:1
+check-ins with all direct reports. Quarterly check-ins are documented in Workday
+but do not generate formal ratings. They serve as a continuous feedback mechanism.
+
+4.4 Promotion Criteria
+Promotions are merit-based. Requirements:
+  • Manager sponsorship (manager nominates the employee)
+  • Skip-level approval (manager's manager must endorse)
+  • HR sign-off on grade band change
+  • No open PIPs or formal disciplinary actions
+
+There is no minimum tenure requirement, but in practice, promotions at Asdon
+rarely occur in the first 12 months of a new role. Tenure is not sufficient
+justification for promotion — demonstrated performance at the next level is required.
+
+4.5 360-Degree Feedback
+360 feedback is collected as part of the year-end review. Employees self-select
+up to 5 peers for peer review (manager may add or remove). Responses are
+anonymous and aggregated; no individual peer responses are shared.
+
+─────────────────────────────────────────────────────────────────────────────
+SECTION 5: COMPENSATION & BENEFITS
+─────────────────────────────────────────────────────────────────────────────
+
+5.1 Salary Review
+Annual salary reviews are conducted in January. Market benchmarking is performed
+by the People team using third-party compensation data. Merit increases are linked
+to the year-end performance rating:
+  • Rating 5 – Exceptional: 6–8% increase
+  • Rating 4 – Exceeds: 4–6% increase
+  • Rating 3 – Meets: 2–4% increase
+  • Rating 2 – Partially Meets: 0–2% (manager discretion)
+  • Rating 1 – Does Not Meet: 0% (PIP must be resolved first)
+
+Off-cycle salary adjustments may be approved by the CFO in exceptional circumstances
+(e.g., counter-offer retention, significant market movement).
+
+5.2 Health Insurance
+Asdon covers 100% of the employee's health insurance premium. Dependent coverage
+(spouse/partner and children) is available at 80% company contribution (employee
+pays the remaining 20% via payroll deduction). Plans offered: Medical, Dental, Vision.
+Open enrolment occurs annually in November for the following January 1 effective date.
+New hires may enrol within 30 days of start date.
+
+5.3 401(k) Retirement Plan
+Asdon matches employee contributions at 50 cents per dollar contributed, up to 6%
+of base salary (maximum employer contribution: 3% of base). Matching contributions
+vest over 3 years: 33% after Year 1, 66% after Year 2, 100% after Year 3.
+Employees are auto-enrolled at a 4% contribution rate; this may be changed at any
+time. The 401(k) plan is administered by Fidelity Investments.
+
+5.4 Equity (Stock Options)
+All full-time employees receive a stock option grant as part of their offer.
+Vesting schedule: 4-year vesting with a 1-year cliff.
+  • 25% vests at the 1-year anniversary
+  • Remaining 75% vests monthly over the following 36 months
+Options expire 10 years from the grant date. For employees who leave the company,
+vested options may be exercised within 90 days of termination (shorter for cause-based
+terminations). Full details in the Equity Incentive Plan document.
+
+5.5 Wellness Reimbursement
+Up to $500 per calendar year, reimbursable for:
+  • Gym memberships and fitness classes
+  • Mental health apps (Calm, Headspace, BetterHelp, etc.)
+  • Nutritional counselling
+  • Ergonomic home office equipment (in addition to the remote stipend)
+Claims must be submitted within 60 days of the expense. Not taxable for US employees
+under the de minimis fringe benefit rule (consult HR for non-US tax treatment).
+
+5.6 Learning & Development (L&D) Reimbursement
+Up to $500 per calendar year for learning-related expenses:
+  • Online courses and certifications
+  • Books and professional publications
+  • Conference attendance (registration fees only; travel covered separately)
+Claims must be submitted in Workday within 60 days. Pre-approval required for
+expenses over $200. The L&D budget is separate from the wellness budget; they
+cannot be combined.
+
+5.7 Remote Work Stipend
+$100/month for all FTEs working remotely, paid automatically via payroll. No
+claims required. This is a taxable benefit in all jurisdictions where Asdon operates.
+
+─────────────────────────────────────────────────────────────────────────────
+SECTION 6: CODE OF CONDUCT & ETHICS
+─────────────────────────────────────────────────────────────────────────────
+
+6.1 Conflicts of Interest
+Employees must disclose all potential conflicts of interest to their manager and HR.
+Conflicts include but are not limited to:
+  • Outside employment or consulting for a competitor or customer
+  • Personal investments in competitors, suppliers, or customers
+  • Personal or family relationships with vendors, candidates, or counterparties
+  • Serving on an external board of directors without HR approval
+
+Disclosures are made via the COI Declaration form in Workday. Failure to disclose
+a known conflict is grounds for disciplinary action, up to and including termination.
+
+6.2 Confidentiality & NDA
+All employees sign a Non-Disclosure Agreement on joining. The NDA remains in effect
+for 2 years after termination for trade secrets and indefinitely for personal data
+and customer data.
+
+Confidential information includes (non-exhaustive):
+  • Financial projections, results, and forecasts
+  • Product roadmaps, source code, and technical architectures
+  • Customer names, contracts, and usage data
+  • Personnel information, salaries, and performance ratings
+  • M&A plans, fundraising activity, and Series B discussions
+  • Executive meeting discussions and board communications
+
+Disclosure of confidential information — intentional or negligent — is a serious
+violation and may result in immediate termination and/or legal action.
+
+6.3 Acceptable Use of Company Systems
+Company devices, networks, and software must be used for legitimate business purposes.
+Incidental personal use is acceptable if it does not interfere with work. Prohibited uses:
+  • Accessing, storing, or transmitting illegal content
+  • Mining cryptocurrency
+  • Installing unauthorised software on company devices
+  • Circumventing IT security controls
+
+Full policy is in the IT Policy document.
+
+6.4 Anti-Harassment & Discrimination
+Asdon has a zero-tolerance policy for harassment and discrimination on the basis of
+race, gender, gender identity, sexual orientation, age, disability, religion, national
+origin, or any other protected characteristic. This policy applies to all work-related
+settings, including in-person, virtual, and social events.
+
+Any employee who witnesses or experiences harassment must report it to HR or the
+anonymous ethics hotline (ethics@asdon.com). Retaliation against anyone who reports
+harassment in good faith is itself a terminable offence.
+
+6.5 Social Media & External Communications
+Employees must not disclose confidential company information on social media.
+Personal opinion posts should include a clear disclaimer that views are personal.
+Media enquiries must be routed through the Communications team.
+
+─────────────────────────────────────────────────────────────────────────────
+SECTION 7: DISCIPLINARY PROCESS
+─────────────────────────────────────────────────────────────────────────────
+
+7.1 Progressive Discipline
+Minor violations (e.g., attendance, conduct, performance):
+  Step 1: Informal discussion and verbal warning (documented in manager notes)
+  Step 2: Formal written warning (signed by employee and manager, filed in Workday)
+  Step 3: Performance Improvement Plan (PIP) — 30 to 90 days
+  Step 4: Termination if PIP goals not met
+
+7.2 Gross Misconduct
+The following actions may result in immediate suspension pending investigation and
+potential termination without prior warning:
+  • Theft, fraud, or financial misconduct
+  • Physical or sexual assault
+  • Deliberate disclosure of confidential information
+  • Falsification of records or expenses
+  • Serious breaches of data protection (e.g., sharing customer data externally)
+  • Repeated or severe harassment or discrimination
+  • Substance use on company premises or during work hours
+
+7.3 Investigation Process
+Before any disciplinary decision, HR will conduct a fair investigation:
+  • Employee is notified in writing of the allegation
+  • Employee has the right to a support person or union representative in meetings
+  • Investigation typically completed within 10 business days
+  • Employee is given opportunity to respond before a decision is made
+
+─────────────────────────────────────────────────────────────────────────────
+SECTION 8: OFFBOARDING & TERMINATION
+─────────────────────────────────────────────────────────────────────────────
+
+8.1 Resignation
+Employees resigning must provide written notice to their manager and HR.
+  • Individual contributors: 2 weeks' notice
+  • Managers and senior ICs: 4 weeks' notice
+  • Directors and above: 6 weeks' notice (or as per contract)
+
+8.2 Termination by the Company
+  • Without cause: Severance paid per the employee's severance schedule
+  • With cause (gross misconduct): No severance; COBRA continuation offered where required
+
+8.3 Severance
+  • Years 0–2: 4 weeks of base salary
+  • Years 2–5: 8 weeks of base salary
+  • Years 5+: 12 weeks of base salary, plus 1 week per year over 5
+
+8.4 Exit Checklist
+Departing employees must complete the following within 5 business days of their last day:
+  • Return all company equipment (laptop, badges, mobile devices, peripherals)
+  • Complete exit interview with HR
+  • Handover all work documentation and in-progress items to designated successor
+  • Revoke personal device access to company systems (SSO, email, VPN)
+  • Sign the Exit Acknowledgement form confirming NDA obligations post-employment
+
+8.5 Garden Leave
+For senior roles (Director level and above), the company may elect to place the employee
+on garden leave during their notice period. During garden leave:
+  • Employee remains employed and receives full pay
+  • Employee may not commence new employment or engage in competing activities
+  • Employee must remain available for knowledge transfer requests
+
+─────────────────────────────────────────────────────────────────────────────
+SECTION 9: GRIEVANCE PROCEDURE
+─────────────────────────────────────────────────────────────────────────────
+
+9.1 Informal Resolution
+Employees are encouraged to raise concerns directly with their manager or the
+relevant party in the first instance. HR can facilitate an informal mediation if
+direct resolution is not possible.
+
+9.2 Formal Grievance
+If informal resolution fails, the employee may raise a formal grievance in writing
+to HR (hr@asdon.com). HR will:
+  • Acknowledge receipt within 2 business days
+  • Assign an investigator (who has no conflict of interest with the grievance)
+  • Complete the investigation and communicate a decision within 20 business days
+  • Provide a right of appeal to the next level of management
+
+9.3 Anonymous Reporting
+The ethics hotline (ethics@asdon.com, also accessible anonymously via the internal
+portal) is available for concerns about misconduct, fraud, or violations of this policy.
+All reports are investigated; anonymous reports are taken as seriously as attributed ones.
+
+─────────────────────────────────────────────────────────────────────────────
+SECTION 10: HEALTH, SAFETY & WELLBEING
+─────────────────────────────────────────────────────────────────────────────
+
+10.1 Workplace Safety
+Asdon is committed to providing a safe working environment. Employees must:
+  • Follow all posted safety instructions in office locations
+  • Report hazards or near-misses to the office manager immediately
+  • Complete mandatory safety induction training within the first 30 days
+
+10.2 Mental Health Support
+Asdon provides access to an Employee Assistance Programme (EAP), offering:
+  • Up to 6 free confidential counselling sessions per year
+  • 24/7 mental health crisis line
+  • Financial and legal advice helpline
+
+EAP access is via the Lyra Health platform (Asdon pays all costs; employees access
+independently of company systems).
+
+10.3 Ergonomic Support
+Employees working remotely or in-office may request an ergonomic assessment.
+The company will fund up to $300 in ergonomic equipment per employee per 3-year cycle,
+in addition to the wellness reimbursement budget.
+
+─────────────────────────────────────────────────────────────────────────────
+CONTACT INFORMATION
+─────────────────────────────────────────────────────────────────────────────
+HR Team (general):          hr@asdon.com
+Confidential / Ethics:      ethics@asdon.com
+Benefits queries:           benefits@asdon.com
+L&D reimbursements:         ld@asdon.com
+Payroll issues:             payroll@asdon.com
+HR Business Partner (Eng):  hrbp-eng@asdon.com
+HR Business Partner (GTM):  hrbp-gtm@asdon.com
+
+HR office hours:            Mon–Fri 9 AM – 5 PM EST
+HR emergency line:          +1-800-ASDON-HR
+
+─────────────────────────────────────────────────────────────────────────────
+POLICY REVISION HISTORY
+─────────────────────────────────────────────────────────────────────────────
+v1.0  – Jan 2024  – Initial policy document
+v2.0  – Jul 2024  – Added parental leave expansion; updated severance schedule
+v2.1  – Oct 2024  – Clarified remote work stipend; added garden leave provision
+v3.0  – Jan 2025  – Full rewrite; added Sections 9 and 10; equity vesting details updated
+v3.1  – Jul 2025  – L&D budget increased from $300 to $500; EAP provider changed to Lyra
+v3.2  – Jan 2026  – Remote stipend confirmed at $100/month; 360-feedback process added

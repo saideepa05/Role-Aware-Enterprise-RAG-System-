@@ -43,5 +43,10 @@
     "name": "Ivan Eng",
     "role": "engineering",
     "department": "Engineering"
+  },
+  "admin": {
+    "name": "Admin",
+    "role": "admin",
+    "department": "Administration"
   }
 }

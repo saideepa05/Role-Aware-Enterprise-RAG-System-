@@ -37,6 +37,7 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from dotenv import load_dotenv
 from langgraph.graph import StateGraph, START, END
+from langgraph.checkpoint.memory import MemorySaver
 from langchain_core.documents import Document
 from langchain_core.messages import HumanMessage, AIMessage
 from langchain_openai import ChatOpenAI
@@ -362,7 +363,7 @@ for dept_agent in [
 
 workflow.add_edge("generate", END)
 
-app = workflow.compile()
+app = workflow.compile(checkpointer=MemorySaver())
 
 
 # ── Exported helper ────────────────────────────────────────────────────────────

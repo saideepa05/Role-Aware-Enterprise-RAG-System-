@@ -1,0 +1,81 @@
+EXECUTIVE MEETING TRANSCRIPTS — CONFIDENTIAL
+=============================================
+
+--- Meeting: Q1 Business Review | 2026-04-03 | Attendees: CEO, CFO, CTO, VP Sales, VP HR ---
+
+CEO: Let's start with sales. Q1 numbers look solid — $7.16M total revenue across regions.
+VP Sales: Yes, NA led with $3.08M enterprise. LATAM is still early but Brazil is tracking well.
+CFO: Engineering costs are a concern. Project Atlas alone was $1.1M in Q1. We need to validate the ROI by Q3.
+CTO: Project Atlas is on track. The legacy migration will reduce operational costs by an estimated $800K annually once complete. We expect it done by end of Q3.
+CEO: That puts us at breakeven by Q4 on that investment. Acceptable. What about headcount?
+VP HR: We filled 18 open roles in Q1. Attrition was 4.2%, which is below industry average. One concern — we have two open senior engineering roles that have been vacant for 11 weeks.
+CTO: Those are critical. The AI prototype work is bottlenecked without a senior ML engineer.
+CEO: HR, escalate those to retained search. Budget approved.
+CFO: One flag for the group — the SOC2 audit is scheduled for Q2. Finance and Engineering need to coordinate on the evidence collection.
+CTO: Noted. Charlie's team will own the technical controls documentation.
+
+--- Meeting: Q2 Strategy Review | 2026-07-01 | Attendees: CEO, CFO, CTO, VP Sales, VP HR ---
+
+CEO: Q2 revenue hit $9.645M — up 35% on Q1. Good momentum.
+VP Sales: The EU upsell campaign was the standout. Grace's team modelled the opportunity accurately.
+CFO: Engineering spend increased to $2.22M in Q2. Project Atlas phase 2 was expensive but necessary. I want a hard cap of $1.5M on Engineering for Q3.
+CTO: That's tight. The AI prototype is moving to internal beta — I'll need at least $1.6M.
+CEO: Split the difference — $1.55M cap, but the AI project gets priority. Anything over cap needs CEO sign-off.
+CFO: Agreed. Also, the SOC2 Type II cert came through. That should help with the enterprise deals pipeline.
+VP Sales: It already has — two enterprise prospects cited it in their procurement checklist.
+VP HR: Retention update: we had three unexpected departures in engineering mid-Q2. Two went to competitors. We're implementing a retention bonus programme for senior ICs — cost is approximately $240K annually.
+CEO: Approved. Losing institutional knowledge is more expensive.
+CTO: One more item — we had a significant payment gateway outage in May. Stripe API connection was intermittent for about 6 hours. Engineering resolved it but we need a post-mortem process.
+CEO: That's a process gap. Engineering and Finance need an SLA for critical payment infrastructure — any outage over 2 hours triggers an executive notification.
+
+--- Meeting: Q3 Planning | 2026-09-15 | Attendees: CEO, CFO, CTO, VP Sales ---
+
+CEO: Project Atlas is done. What are the actual savings?
+CTO: Confirmed $780K annual reduction in infrastructure costs — slightly below the $800K estimate but within margin.
+CFO: Engineering Q3 spend came in at $2.7M — $150K over the agreed cap. CTO, we discussed this.
+CTO: The AI R&D overrun was approved verbally by the CEO in August.
+CEO: Correct — I approved that. Note it for the record, Grace.
+CFO: Understood. Sales are on track — Q3 is looking like our strongest quarter. NA alone is projecting $5M revenue.
+VP Sales: Confirmed. We have three large enterprise deals closing before September 30.
+CEO: If Q3 closes as projected, we'll be well positioned for a Series B conversation in Q4. Keep this between the four of us for now.
+
+--- Meeting: Incident Review | 2026-05-20 | Attendees: CTO, VP Engineering, VP Finance ---
+
+CTO: This is a post-mortem on the May 14 incidents. We had five separate service issues in one day.
+VP Engineering: The payment gateway timeout was the most impactful — 847 transactions were delayed, none lost. The root cause was a Stripe API rate limit we weren't throttling for.
+CFO: What's the revenue impact estimate?
+VP Engineering: Approximately $42K in delayed settlements. All resolved within 24 hours.
+CTO: The database CPU spike on replica-db-2 was related — a poorly optimised query from the new reporting dashboard was hammering the replica.
+VP Engineering: We've since added query timeout enforcement and auto-scaling rules. replica-db-3 is now permanently in the cluster.
+CFO: The React frontend crash affected the user profile page. Any customer-facing SLA breach?
+VP Engineering: Two enterprise customers triggered SLA breach notifications. We've issued service credits totalling $8,500.
+CTO: Going forward: all production deployments require load testing against replica-db-2 query patterns. Engineering will own a weekly infrastructure health report shared with Finance.
+
+--- Meeting: Quarterly People Review | 2026-08-05 | Attendees: CEO, VP HR, CFO, CTO ---
+
+CEO: Let's talk people first. Where are we on headcount and retention?
+VP HR: We're at 187 FTEs as of end of July. Net adds of 14 in Q3 so far. Attrition is 3.8% YTD, which is the lowest we've recorded. The retention bonus programme is working.
+CEO: Good. The engineering vacancies from last quarter — filled?
+CTO: Yes. We filled the two senior ML roles in late June. They're already contributing to the AI prototype. We also hired a VP of Platform Engineering who starts in September.
+VP HR: The offer acceptance rate in engineering was 94% this quarter. Comp is competitive. However, we've had informal signals that two mid-level engineers are receiving aggressive recruiter outreach from competitors.
+CEO: What do we do?
+VP HR: I'd recommend proactive retention conversations. Not necessarily counter-offers, but managers checking in on career development. We should also accelerate equity refresh grants — these were approved in January but haven't been issued yet.
+CFO: Equity refresh grants will cost approximately $320K in dilution. I'll flag this to the board but it's within the pre-approved range.
+CTO: I'll have the engineering managers reach out this week.
+VP HR: One more item — we had a formal grievance filed last month related to a promotion decision in sales. HR investigated; we found the process was followed correctly but communication to the unsuccessful candidate was poor. We've coached the manager and updated the promotion communication template.
+CEO: Good. These things matter. A declined promotion shouldn't result in a grievance if it's handled well.
+VP HR: Agreed. Final note: we're rolling out mandatory unconscious bias training in Q3 for all people managers. Completion deadline is September 30.
+
+--- Meeting: Series B Preparation | 2026-10-01 | Attendees: CEO, CFO, VP Sales, Legal Counsel ---
+
+CEO: We're four weeks from the target close date on the Series B. Where do we stand?
+CFO: We have term sheets from three investors. Lead is Meridian Ventures at a $185M pre-money valuation. Two co-investors at $15M each. Total raise target: $40M.
+VP Sales: Revenue through Q3 is $26.5M annualised. Q4 is tracking to close the year at approximately $32M ARR. That's the anchor number investors are responding to.
+CEO: What's Meridian's key diligence concern?
+CFO: Two things: customer concentration risk and engineering burn. Our top 5 customers represent 28% of ARR — they want that below 25% by the end of FY27. And engineering spend at 22% of revenue is high versus their SaaS benchmarks.
+CTO: [joining late] Engineering is elevated because of Project Atlas and the AI R&D investment. Both are now done. Run-rate engineering cost should normalise to around 17% of revenue in FY27.
+Legal: From a legal diligence standpoint, we're clean. SOC2 Type II, GDPR compliance, no material litigation. The PCI-DSS incident from April has been remediated and documented. I'd recommend proactively sharing the remediation report — better than Meridian finding it themselves.
+CEO: Agreed. CFO, make sure the data room includes the remediation report with the security incident docs.
+CFO: Already added. One more item: IP ownership. We need all contractors who contributed to the core ML pipeline to sign IP assignment agreements before close. Legal, can you identify who's outstanding?
+Legal: I'll have a list by end of week. There are approximately 8 contractors in scope.
+CEO: Close by October 31. We don't extend. The board is aligned, the team is ready. Let's execute.

@@ -1,0 +1,102 @@
+Department,Category,Revenue,Expenses,Profit,Region,Notes
+Sales,Enterprise deals,4100000,750000,3350000,NA,Pipeline conversion rate improved to 38%
+Sales,SMB deals,1050000,310000,740000,APAC,Second office opened in Singapore
+Sales,Renewals,2300000,215000,2085000,EU,Upsell campaign drove 12% revenue lift
+Sales,New logos,980000,390000,590000,LATAM,Brazil deal closed; Mexico still in negotiation
+Sales,Channel partners,680000,195000,485000,NA,Five reseller partners now active
+Sales,Professional services,490000,155000,335000,EU,Three enterprise implementations completed
+Sales,Upsell / expansion,1140000,125000,1015000,NA,Seat expansions accelerating in Q2
+Sales,Trial conversions,290000,78000,212000,APAC,Trial-to-paid rate improved to 24%
+Engineering,Infrastructure,0,1350000,-1350000,NA,Project Atlas phase 2 — data centre migration
+Engineering,R&D,0,680000,-680000,NA,AI prototype moved to internal beta
+Engineering,Cloud,0,190000,-190000,NA,Reserved instance savings realised
+Engineering,Security,0,172000,-172000,NA,SOC2 Type II audit preparation costs
+Engineering,DevOps tooling,0,105000,-105000,NA,Deployment pipeline overhaul
+Finance,Operations,0,430000,-430000,NA,SOC2 audit completed successfully
+Finance,FP&A,0,155000,-155000,NA,Board reporting and investor deck preparation
+Finance,Audit & compliance,0,210000,-210000,NA,SOC2 external audit fees
+Finance,Treasury,0,48000,-48000,NA,FX gains on EUR; hedging adjusted
+HR,Recruitment,0,290000,-290000,NA,Headcount target met; focus shifted to retention
+HR,Benefits,0,740000,-740000,NA,Enhanced health plan rolled out to all employees
+HR,L&D,0,98000,-98000,NA,L&D budget fully utilised in Q2
+HR,Payroll ops,0,58000,-58000,NA,Payroll vendor migration completed
+Marketing,Digital campaigns,1450000,680000,770000,NA,Summer campaign outperformed by 22%
+Marketing,Events,320000,210000,110000,NA,Hosted first user conference; ticket revenue generated
+Marketing,Content & brand,0,118000,-118000,NA,Brand refresh; new website launched
+Marketing,PR,0,78000,-78000,NA,Coverage in TechCrunch and Forbes
+Legal,Outside counsel,0,245000,-245000,NA,Series B term sheet review
+Legal,Compliance,0,105000,-105000,NA,GDPR audit passed; CCPA update
+Legal,IP & patents,0,62000,-62000,NA,Two new patents granted
+IT,SaaS licences,0,345000,-345000,NA,CRM and ITSM renewal
+IT,Hardware,0,185000,-185000,NA,35 new hire laptops + AV equipment
+IT,Networking,0,78000,-78000,NA,Singapore office network setup
+IT,Support,0,102000,-102000,NA,Helpdesk volume up due to office expansion
+Operations,Facilities,0,468000,-468000,NA,Singapore office fit-out costs
+Operations,Travel & expenses,0,195000,-195000,NA,EU sales road show and user conference
+Operations,Office supplies,0,28000,-28000,NA,General consumables
+Customer Success,CSM headcount,0,540000,-540000,NA,9 CSMs; two senior hires in Q2
+Customer Success,Onboarding,0,115000,-115000,NA,Implementation for 24 new customers
+Customer Success,Support tooling,0,55000,-55000,NA,Zendesk enterprise tier upgrade
+Product,Product management,0,420000,-420000,NA,5 PMs; head of product hired
+Product,UX & design,0,245000,-245000,NA,3 designers; accessibility audit
+Product,User research,0,85000,-85000,NA,Quarterly user research programme
+Research,Applied ML,0,385000,-385000,NA,GPU cluster expanded for beta training
+Research,Data science,0,210000,-210000,NA,4 data scientists; MLflow deployed
+Executive,Leadership,0,530000,-530000,NA,C-suite salaries Q2
+Executive,Board & governance,0,92000,-92000,NA,Board offsite + D&O renewal
+Executive,Strategic initiatives,0,185000,-185000,NA,M&A target identification
+Sales,Government sector,840000,225000,615000,NA,Federal contract phase 2 awarded
+Sales,Healthcare vertical,720000,195000,525000,NA,Three hospital systems onboarded
+Sales,Education vertical,380000,112000,268000,NA,Additional university licences
+Engineering,Data engineering,0,225000,-225000,NA,Snowflake migration phase 2
+Engineering,QA & testing,0,135000,-135000,NA,End-to-end test coverage reaches 78%
+Finance,Tax,0,95000,-95000,NA,Q2 estimated tax payment
+Finance,Accounts receivable,0,42000,-42000,NA,DSO reduced to 38 days
+HR,DEI programmes,0,62000,-62000,NA,Pay equity analysis completed
+HR,Employee relations,0,45000,-45000,NA,Two ER cases resolved
+Marketing,Analyst relations,0,88000,-88000,NA,Gartner Cool Vendor mention secured
+Marketing,Partner marketing,0,115000,-115000,NA,Joint webinar series with AWS
+Legal,Employment law,0,72000,-72000,NA,Employment contracts updated for Singapore
+IT,Cybersecurity,0,195000,-195000,NA,SOC2 technical controls implementation
+IT,Data management,0,108000,-108000,NA,Data catalogue deployed
+Operations,Insurance,0,225000,-225000,NA,Policy renewed; cyber coverage increased
+Operations,Logistics,0,68000,-68000,NA,Singapore office hardware shipped
+Customer Success,Renewals ops,0,78000,-78000,NA,Q2 renewals 97% on-time
+Customer Success,Community,0,55000,-55000,NA,Community launched; 340 members
+Product,Analytics,0,102000,-102000,NA,Amplitude dashboards built for all squads
+Research,Infrastructure research,0,158000,-158000,NA,Multi-region inference architecture
+Executive,Investor relations,0,115000,-115000,NA,Series B preparation roadshow
+Sales,Mid-market,1680000,410000,1270000,EU,EU mid-market team doubled
+Sales,Strategic accounts,2240000,320000,1920000,NA,Two strategic accounts expanded significantly
+Engineering,Platform engineering,0,365000,-365000,NA,Internal platform v1 released
+Engineering,Mobile,0,215000,-215000,NA,Mobile app v2 launched on iOS/Android
+Finance,Accounts payable,0,35000,-35000,NA,AP automation live
+HR,Workforce planning,0,68000,-68000,NA,H2 headcount plan approved
+Marketing,Product marketing,0,178000,-178000,NA,Product launch campaign for AI features
+Legal,Data privacy,0,82000,-82000,NA,DPA updates for Singapore operations
+IT,Identity & access,0,112000,-112000,NA,SSO fully deployed across all tools
+Operations,Sustainability,0,48000,-48000,NA,Carbon footprint assessment completed
+Customer Success,Escalations,0,62000,-62000,NA,Two critical escalations resolved
+Product,Mobile product,0,158000,-158000,NA,Mobile roadmap for H2 defined
+Research,NLP research,0,245000,-245000,NA,Fine-tuned model achieves 91% accuracy
+Executive,Communications,0,78000,-78000,NA,Company all-hands and Q2 town hall
+Sales,Fintech vertical,580000,155000,425000,NA,Fintech vertical now $1M ARR
+Sales,Retail vertical,420000,128000,292000,NA,Retail analytics v2 launched
+Engineering,Reliability,0,178000,-178000,NA,SLO framework implemented; 99.8% uptime
+Finance,Financial reporting,0,92000,-92000,NA,Half-year results prepared
+HR,Compensation & benefits ops,0,72000,-72000,NA,Benefits open enrolment completed
+Marketing,Social media,0,68000,-68000,NA,LinkedIn followers up 34% in Q2
+Legal,Vendor contracts,0,58000,-58000,NA,15 vendor contracts renewed
+IT,Collaboration tools,0,128000,-128000,NA,Slack and Zoom licences expanded
+Operations,Fleet & assets,0,48000,-48000,NA,Asset tracking system deployed
+Customer Success,Training & enablement,0,88000,-88000,NA,Customer LMS launched with 12 courses
+Product,Growth product,0,195000,-195000,NA,Activation rate improved from 62% to 71%
+Research,Computer vision,0,215000,-215000,NA,Document OCR model in production
+Executive,Strategy consulting,0,285000,-285000,NA,Market expansion strategy finalised
+Sales,Nonprofit vertical,215000,78000,137000,NA,Nonprofit tier revenue growing
+Engineering,API platform,0,268000,-268000,NA,Public API v2 in beta; 25 partners testing
+Finance,Risk management,0,68000,-68000,NA,Risk register updated post-SOC2
+HR,HR systems,0,115000,-115000,NA,Workday fully live
+Marketing,Demand generation,0,320000,-320000,NA,"MQL target 2,800; achieved 2,950"
+IT,Backup & DR,0,102000,-102000,NA,DR failover test passed — RTO 47 min
+Customer Success,Health scoring,0,58000,-58000,NA,78% of accounts green; 8% red

@@ -1,0 +1,132 @@
+EMPLOYEE HANDBOOK — ASDON GROUP
+================================
+Version 2.1 | Effective January 2026
+
+This handbook supplements the official HR Policies document. In cases of conflict,
+the HR Policies document takes precedence. Employees should refer to HR Policies
+for definitive policy terms.
+
+SECTION 1: WELCOME & CULTURE
+------------------------------
+Asdon Group is committed to a high-performance, inclusive workplace. We expect
+every employee to act with integrity, communicate openly, and take ownership of
+their work.
+
+Our core values: Accountability | Curiosity | Collaboration | Customer Obsession
+
+SECTION 2: WORKING HOURS & FLEXIBILITY
+----------------------------------------
+Asdon operates a flexible work model. Employees are expected to be available
+during core collaboration hours: 10:00 AM to 3:00 PM in their local time zone.
+[Note: The official HR Policy specifies core hours as 10 AM–3 PM EST. Where
+there is a discrepancy, EST applies for cross-team scheduling.]
+
+Full-time employees work a standard 40-hour week. Overtime is not expected
+routinely and must be pre-approved by a line manager.
+
+Remote work is supported for all roles. A monthly remote work stipend of $150
+is provided to cover home office expenses including internet and peripherals.
+[Note: The official HR Policy document lists the stipend as $100/month. HR is
+currently reviewing this figure; employees should contact HR directly to confirm
+the applicable amount for their contract year.]
+
+SECTION 3: TIME OFF
+--------------------
+3.1 Annual Leave
+Employees receive 20 days of Paid Time Off (PTO) per calendar year, accruing
+at 1.67 days per month. PTO does not roll over beyond 5 days at year end.
+
+3.2 Sick Leave
+Up to 10 days of paid sick leave per year. A doctor's note is required for
+absences exceeding 3 consecutive days.
+
+3.3 Public Holidays
+All employees receive the standard public holidays for their country of
+employment. US employees receive 11 federal holidays.
+
+3.4 Parental Leave
+Primary caregivers: 16 weeks fully paid parental leave.
+Secondary caregivers: 8 weeks fully paid parental leave.
+Parental leave can be taken any time within the first 12 months of the child's
+birth or adoption.
+
+3.5 Bereavement Leave
+Up to 5 days paid leave for immediate family. Up to 2 days for extended family.
+
+SECTION 4: PERFORMANCE & DEVELOPMENT
+---------------------------------------
+4.1 Performance Reviews
+Formal reviews occur twice yearly: June and December. Reviews are calibrated
+across departments to ensure consistency.
+
+4.2 Quarterly Check-ins
+In addition to formal reviews, managers are expected to hold structured
+quarterly check-ins with each direct report. These are documented in the
+performance management system but do not affect ratings directly.
+
+4.3 Promotion Criteria
+Promotions are merit-based and require manager sponsorship and skip-level
+approval. Band changes require HR sign-off. There is no automatic tenure-based
+promotion.
+
+4.4 Learning & Development
+Employees are eligible for up to $500 per year in learning reimbursement,
+covering courses, conferences, books, and certifications. Claims must be
+submitted within 60 days of the expense.
+
+SECTION 5: COMPENSATION & BENEFITS
+-------------------------------------
+5.1 Salary Reviews
+Salary reviews are conducted annually in January. Market benchmarking is used
+to determine adjustments. Merit increases range from 0–8% depending on
+performance rating.
+
+5.2 Health Insurance
+The company covers 100% of the employee's health insurance premium.
+Dependent coverage is available at 80% company contribution.
+
+5.3 Wellness Reimbursement
+Up to $500 per year for gym memberships, mental health apps, or wellness
+programmes. Separate from the L&D budget.
+
+5.4 Equity
+All full-time employees receive stock options as part of their offer package.
+Vesting schedule: 4 years with a 1-year cliff. Details in your offer letter.
+
+SECTION 6: CODE OF CONDUCT
+----------------------------
+6.1 Conflicts of Interest
+Employees must disclose any potential conflicts of interest to their manager
+and HR. This includes outside employment, investments, or personal relationships
+with vendors.
+
+6.2 Confidentiality
+All employees sign an NDA on joining. Company financials, product roadmaps,
+customer data, and personnel information are strictly confidential.
+Disclosure of confidential information — including executive meeting discussions,
+financial projections, or Series B plans — is grounds for immediate termination.
+
+6.3 Data Handling
+Customer data must never be stored on personal devices. All data handling must
+comply with the company's Data Classification Policy (see IT Policy document).
+
+6.4 Workplace Harassment
+Asdon has zero tolerance for harassment or discrimination. All incidents should
+be reported to HR immediately. Anonymous reporting is available via the ethics
+hotline.
+
+SECTION 7: DISCIPLINARY PROCESS
+----------------------------------
+Minor violations: verbal warning → written warning → performance improvement plan.
+Gross misconduct (data breach, fraud, harassment): immediate suspension pending
+investigation; potential termination without notice.
+
+SECTION 8: OFFBOARDING
+------------------------
+Employees leaving Asdon must:
+- Return all company equipment within 5 business days of last day
+- Complete an exit interview with HR
+- Ensure all work is documented and handed over
+- Revoke personal device access to company systems
+
+Garden leave may apply for senior roles at the company's discretion.
